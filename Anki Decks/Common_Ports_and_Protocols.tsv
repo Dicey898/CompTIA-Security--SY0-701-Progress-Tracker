@@ -1,0 +1,28 @@
+#separator:tab
+#html:true
+#tags column:3
+What port and protocol are used by SSH and SFTP?	<b>Port 22 (TCP)</b>.<br>Provides encrypted remote command line access (SSH) and secure file transfer (SFTP).	SY0-701 Ports Security+
+What port does insecure Telnet use?	<b>Port 23 (TCP)</b>.<br>Transmits terminal communications in cleartext (should be replaced by SSH).	SY0-701 Ports Security+
+What port does DNS use and what protocol adds cryptographic integrity?	<b>Port 53 (TCP/UDP)</b>.<br><b>DNSSEC</b> adds cryptographic digital signatures to ensure DNS response integrity.	SY0-701 Ports Security+
+What port does TACACS+ use and what makes it distinct from RADIUS?	<b>Port 49 (TCP)</b>.<br>TACACS+ separates Authentication, Authorization, and Accounting (AAA), and <b>encrypts the entire packet payload</b>.	SY0-701 Ports Security+
+What ports are used by standard RADIUS authentication and accounting?	<b>UDP Port 1812 (Authentication)</b> and <b>UDP Port 1813 (Accounting)</b>.<br>(Legacy ports: 1645/1646). Encrypts only the password.	SY0-701 Ports Security+
+What port does Kerberos use in Active Directory environments?	<b>Port 88 (TCP/UDP)</b>.<br>Issues Ticket Granting Tickets (TGT) and service tickets from the Key Distribution Center (KDC).	SY0-701 Ports Security+
+What is the difference between LDAP and LDAPS ports?	<b>LDAP:</b> Port <b>389 (TCP)</b> - Cleartext directory lookups.<br><b>LDAPS:</b> Port <b>636 (TCP)</b> - Encrypted directory lookups over TLS.	SY0-701 Ports Security+
+What ports are used by insecure HTTP and secure HTTPS?	<b>HTTP:</b> Port <b>80 (TCP)</b>.<br><b>HTTPS:</b> Port <b>443 (TCP)</b> (encrypted via TLS).	SY0-701 Ports Security+
+What ports are used by insecure SMTP and secure SMTPS?	<b>SMTP:</b> Port <b>25 (TCP)</b>.<br><b>SMTPS:</b> Port <b>465 or 587 (TCP)</b> using TLS encryption.	SY0-701 Ports Security+
+What ports are used by insecure IMAP and secure IMAPS?	<b>IMAP:</b> Port <b>143 (TCP)</b>.<br><b>IMAPS:</b> Port <b>993 (TCP)</b> using TLS encryption.	SY0-701 Ports Security+
+What ports are used by insecure POP3 and secure POP3S?	<b>POP3:</b> Port <b>110 (TCP)</b>.<br><b>POP3S:</b> Port <b>995 (TCP)</b> using TLS encryption.	SY0-701 Ports Security+
+What port is used by Microsoft Remote Desktop Protocol (RDP)?	<b>Port 3389 (TCP/UDP)</b>.<br>Enables graphical remote desktop sessions.	SY0-701 Ports Security+
+What port is used by Microsoft Server Message Block (SMB)?	<b>Port 445 (TCP)</b>.<br>Used for file sharing, printers, and IPC in Windows networks.	SY0-701 Ports Security+
+What port does SNMP use for queries and traps, and which version adds encryption?	<b>UDP Port 161 (Manager queries)</b> and <b>UDP Port 162 (Agent traps)</b>.<br><b>SNMPv3</b> adds confidentiality (encryption) and message authentication.	SY0-701 Ports Security+
+What port does NTP (Network Time Protocol) use?	<b>Port 123 (UDP)</b>.<br>Synchronizes system clocks, vital for Kerberos ticketing and log correlation.	SY0-701 Ports Security+
+What port is used by secure Syslog over TLS?	<b>Port 6514 (TCP)</b>.<br>(Standard insecure syslog uses UDP 514).	SY0-701 Ports Security+
+What port does TFTP (Trivial File Transfer Protocol) use?	<b>Port 69 (UDP)</b>.<br>Very simple, unauthenticated file transfer often used for network device firmware boots.	SY0-701 Ports Security+
+What port does Microsoft SQL Server communicate on by default?	<b>Port 1433 (TCP)</b>.	SY0-701 Ports Security+
+What port does MySQL communicate on by default?	<b>Port 3306 (TCP)</b>.	SY0-701 Ports Security+
+What port does Oracle Database communicate on by default?	<b>Port 1521 (TCP)</b>.	SY0-701 Ports Security+
+What ports are used by DHCP server and client?	<b>UDP 67 (Server)</b> and <b>UDP 68 (Client)</b>.	SY0-701 Ports Security+
+What ports are used by SIP and secure SIPS for VoIP signaling?	<b>SIP:</b> Port <b>5060 (TCP/UDP)</b>.<br><b>SIPS:</b> Port <b>5061 (TCP)</b> over TLS.	SY0-701 Ports Security+
+What ports are used by standard FTP control and data channels?	<b>Port 21 (TCP - Control)</b> and <b>Port 20 (TCP - Active Data)</b>.	SY0-701 Ports Security+
+What port is used by FTPS (FTP over SSL/TLS)?	<b>Port 989/990 (TCP)</b>.<br>(Note: SFTP uses SSH on port 22).	SY0-701 Ports Security+
+What ports were used by legacy NetBIOS?	<b>UDP 137 (Name Service), UDP 138 (Datagram), TCP 139 (Session Service)</b>.	SY0-701 Ports Security+

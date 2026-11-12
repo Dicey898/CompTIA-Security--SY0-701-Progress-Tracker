@@ -1,0 +1,9 @@
+#separator:tab
+#html:true
+#tags column:3
+What is the formula for Single Loss Expectancy (SLE)?	<b>SLE = Asset Value (AV) × Exposure Factor (EF)</b><br><br>Where AV is the total dollar value of the asset and EF is the percentage loss caused by a realized threat.	SY0-701 Formulas Calculations
+What is the formula for Annualized Loss Expectancy (ALE)?	<b>ALE = SLE × ARO (Annualized Rate of Occurrence)</b><br><br>Represents total projected financial loss per year for a given risk.	SY0-701 Formulas Calculations
+If a server worth $80,000 has an Exposure Factor of 25% and an incident is expected once every 2 years, calculate SLE and ALE.	<b>SLE</b> = $80,000 × 0.25 = <b>$20,000</b><br><b>ARO</b> = 1 / 2 = <b>0.5</b><br><b>ALE</b> = $20,000 × 0.5 = <b>$10,000 / year</b>.	SY0-701 Formulas Calculations
+What is the formula for calculating Safeguard Cost-Benefit?	<b>Annual Benefit = (ALE_before - ALE_after) - Annual_Cost_of_Safeguard</b><br><br>If positive, the control is financially justified. If negative, the control costs more than it saves.	SY0-701 Formulas Calculations
+What is the formula for Mean Time Between Failures (MTBF)?	<b>MTBF = Total Operational Hours / Number of Failures</b><br><br>Measures hardware reliability.	SY0-701 Formulas Calculations
+What is the formula for Mean Time to Repair (MTTR)?	<b>MTTR = Total Maintenance Downtime Hours / Number of Repairs</b><br><br>Measures maintainability and recovery speed.	SY0-701 Formulas Calculations

@@ -1,0 +1,24 @@
+#separator:tab
+#html:true
+#tags column:3
+Under GDPR, within how many hours must a data breach be reported to supervisory authorities?	Within <b>72 hours</b> of becoming aware of the breach.	SY0-701::Day20 SY0-701 SY0-701::Domain5 SY0-701::5.4 Compliance
+Under privacy laws, what is the difference between a Data Controller and a Data Processor?	<b>Data Controller:</b> Decides <i>why</i> and <i>how</i> personal data is collected and processed.<br><br><b>Data Processor:</b> A third party that processes data <i>strictly on behalf of and according to instructions from</i> the Data Controller.	SY0-701::Day20 SY0-701 SY0-701::Domain5 SY0-701::5.4 Privacy
+What is the critical difference between a SOC 2 Type 1 and a SOC 2 Type 2 report?	<b>SOC 2 Type 1:</b> Tests the suitability of security control design at a <b>single snapshot in time</b>.<br><br><b>SOC 2 Type 2:</b> Tests the operating effectiveness of security controls over a <b>duration of time (typically 6-12 months)</b>.	SY0-701::Day20 SY0-701 SY0-701::Domain5 SY0-701::5.5 Audits
+What is the difference between a SOC 2 and a SOC 3 report?	<b>SOC 2:</b> A comprehensive, confidential technical audit report intended for management, regulators, and verified enterprise business clients.<br><br><b>SOC 3:</b> A publicly distributable summary of the SOC 2 audit with executive findings that contains no confidential internal system details.	SY0-701::Day20 SY0-701 SY0-701::Domain5 SY0-701::5.5 Audits
+What are the 5 Trust Services Criteria evaluated in a SOC 2 audit?	1. <b>Security</b> (Common Criteria - Mandatory)<br>2. <b>Availability</b><br>3. <b>Confidentiality</b><br>4. <b>Processing Integrity</b><br>5. <b>Privacy</b>	SY0-701::Day20 SY0-701 SY0-701::Domain5 SY0-701::5.5 Audits
+What is PCI DSS and what data does it protect?	<b>Payment Card Industry Data Security Standard:</b> Security standard governing any organization handling <b>Cardholder Data (CHD)</b>, requiring encryption of PANs, network firewalls, vulnerability scanning, and access restrictions.	SY0-701::Day20 SY0-701 SY0-701::Domain5 SY0-701::5.4 Compliance
+What does CIA stand for in information security?	<b>Confidentiality, Integrity, and Availability</b>.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does AAA stand for in network access control?	<b>Authentication, Authorization, and Accounting</b>.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does EDR stand for and what is its role?	<b>Endpoint Detection and Response</b>: Continuous behavioral monitoring and automated threat containment on endpoints.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does XDR stand for?	<b>Extended Detection and Response</b>: Multi-vector telemetry integration (endpoints, cloud, identity, network).	SY0-701::Day20 SY0-701 Acronyms Security+
+What does SIEM stand for?	<b>Security Information and Event Management</b>: Centralized log aggregation, normalization, correlation, and alerting.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does SOAR stand for?	<b>Security Orchestration, Automation, and Response</b>: Automated incident mitigation workflows and playbooks.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does PKI stand for?	<b>Public Key Infrastructure</b>: Framework of hardware, software, and policies managing digital certificates.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does CRL stand for?	<b>Certificate Revocation List</b>: A static list of revoked certificates published by a CA.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does OCSP stand for?	<b>Online Certificate Status Protocol</b>: Real-time query to check certificate validity status.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does CSR stand for in PKI?	<b>Certificate Signing Request</b>: An application file sent to a CA containing the applicant's public key.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does MFA stand for and what is its rule?	<b>Multi-Factor Authentication</b>: Requiring two or more factors from *different* authentication categories.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does RBAC stand for?	<b>Role-Based Access Control</b>: Permissions assigned to defined job roles rather than individual users.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does ABAC stand for?	<b>Attribute-Based Access Control</b>: Dynamic permissions evaluated using subject, object, action, and environment attributes.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does MAC stand for in access control models?	<b>Mandatory Access Control</b>: Operating system assigns access based on fixed security clearance labels.	SY0-701::Day20 SY0-701 Acronyms Security+
+What does DAC stand for in access control models?	<b>Discretionary Access Control</b>: Resource owner determines permissions.	SY0-701::Day20 SY0-701 Acronyms Security+

@@ -1,0 +1,6 @@
+#separator:tab
+#html:true
+#tags column:3
+What is the primary difference between EDR and traditional signature-based antivirus?	Traditional antivirus relies on known file signatures to block malware.<br><br><b>EDR (Endpoint Detection and Response)</b> continuously records endpoint activity, analyzes behavioral anomalies in memory and process trees in real time, and provides automated containment capabilities.	SY0-701::Day14 SY0-701 SY0-701::Domain4 SY0-701::4.1 EndpointSecurity
+What are CIS Benchmarks?	Prescriptive, consensus-based security configuration guides published by the Center for Internet Security to harden operating systems, web servers, databases, and network devices.	SY0-701::Day14 SY0-701 SY0-701::Domain4 SY0-701::4.1 Hardening
+What is Mobile Device Management (MDM) Containerization?	Separating personal employee data and corporate enterprise applications into isolated, encrypted sandboxes on a mobile device (BYOD), allowing IT to remotely wipe corporate data without touching personal photos or texts.	SY0-701::Day14 SY0-701 SY0-701::Domain4 SY0-701::4.1 MobileSecurity

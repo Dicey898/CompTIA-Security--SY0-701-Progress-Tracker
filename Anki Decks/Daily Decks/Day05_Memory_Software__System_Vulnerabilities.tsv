@@ -1,0 +1,5 @@
+#separator:tab
+#html:true
+#tags column:3
+What is a Buffer Overflow vulnerability?	An application bug occurring when software writes more data to a fixed-size memory buffer than allocated, overflowing into adjacent memory space and potentially allowing arbitrary code execution.	SY0-701::Day05 SY0-701 SY0-701::Domain2 SY0-701::2.3 Vulnerabilities
+What is a Race Condition (TOCTOU)?	<b>Time-of-Check to Time-of-Use</b>: A vulnerability where an attacker alters a system resource or state during the microsecond gap between when permissions are checked and when the action is executed.	SY0-701::Day05 SY0-701 SY0-701::Domain2 SY0-701::2.3 Vulnerabilities

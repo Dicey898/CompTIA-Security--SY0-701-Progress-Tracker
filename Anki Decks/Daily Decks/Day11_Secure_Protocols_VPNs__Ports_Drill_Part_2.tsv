@@ -1,0 +1,18 @@
+#separator:tab
+#html:true
+#tags column:3
+In IPsec, what is the critical security difference between AH and ESP?	<b>AH (Authentication Header - Protocol 51):</b> Provides authentication and integrity, but <b>NO encryption (no confidentiality)</b>.<br><br><b>ESP (Encapsulating Security Payload - Protocol 50):</b> Provides <b>Confidentiality (encryption)</b>, Integrity, and Authentication.	SY0-701::Day11 SY0-701 SY0-701::Domain3 SY0-701::3.2 SecureProtocols
+What is the difference between a Split Tunnel and Full Tunnel VPN?	<b>Full Tunnel:</b> <i>All</i> network traffic (corporate and general web browsing) routes encrypted through the corporate VPN gateway.<br><br><b>Split Tunnel:</b> Only traffic destined for corporate subnets routes through the VPN; normal internet browsing uses the user's local ISP connection.	SY0-701::Day11 SY0-701 SY0-701::Domain3 SY0-701::3.2 SecureProtocols
+What port is used by Microsoft Server Message Block (SMB)?	<b>Port 445 (TCP)</b>.<br>Used for file sharing, printers, and IPC in Windows networks.	SY0-701::Day11 SY0-701 Ports Security+
+What port does SNMP use for queries and traps, and which version adds encryption?	<b>UDP Port 161 (Manager queries)</b> and <b>UDP Port 162 (Agent traps)</b>.<br><b>SNMPv3</b> adds confidentiality (encryption) and message authentication.	SY0-701::Day11 SY0-701 Ports Security+
+What port does NTP (Network Time Protocol) use?	<b>Port 123 (UDP)</b>.<br>Synchronizes system clocks, vital for Kerberos ticketing and log correlation.	SY0-701::Day11 SY0-701 Ports Security+
+What port is used by secure Syslog over TLS?	<b>Port 6514 (TCP)</b>.<br>(Standard insecure syslog uses UDP 514).	SY0-701::Day11 SY0-701 Ports Security+
+What port does TFTP (Trivial File Transfer Protocol) use?	<b>Port 69 (UDP)</b>.<br>Very simple, unauthenticated file transfer often used for network device firmware boots.	SY0-701::Day11 SY0-701 Ports Security+
+What port does Microsoft SQL Server communicate on by default?	<b>Port 1433 (TCP)</b>.	SY0-701::Day11 SY0-701 Ports Security+
+What port does MySQL communicate on by default?	<b>Port 3306 (TCP)</b>.	SY0-701::Day11 SY0-701 Ports Security+
+What port does Oracle Database communicate on by default?	<b>Port 1521 (TCP)</b>.	SY0-701::Day11 SY0-701 Ports Security+
+What ports are used by DHCP server and client?	<b>UDP 67 (Server)</b> and <b>UDP 68 (Client)</b>.	SY0-701::Day11 SY0-701 Ports Security+
+What ports are used by SIP and secure SIPS for VoIP signaling?	<b>SIP:</b> Port <b>5060 (TCP/UDP)</b>.<br><b>SIPS:</b> Port <b>5061 (TCP)</b> over TLS.	SY0-701::Day11 SY0-701 Ports Security+
+What ports are used by standard FTP control and data channels?	<b>Port 21 (TCP - Control)</b> and <b>Port 20 (TCP - Active Data)</b>.	SY0-701::Day11 SY0-701 Ports Security+
+What port is used by FTPS (FTP over SSL/TLS)?	<b>Port 989/990 (TCP)</b>.<br>(Note: SFTP uses SSH on port 22).	SY0-701::Day11 SY0-701 Ports Security+
+What ports were used by legacy NetBIOS?	<b>UDP 137 (Name Service), UDP 138 (Datagram), TCP 139 (Session Service)</b>.	SY0-701::Day11 SY0-701 Ports Security+

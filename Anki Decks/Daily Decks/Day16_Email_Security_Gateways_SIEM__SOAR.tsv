@@ -1,0 +1,7 @@
+#separator:tab
+#html:true
+#tags column:3
+Explain the functions of SPF, DKIM, and DMARC in email security.	1. <b>SPF:</b> DNS TXT record listing authorized sending mail server IP addresses.<br>2. <b>DKIM:</b> Signs outbound emails with a private key; recipient verifies with public key in DNS.<br>3. <b>DMARC:</b> Directs recipient mail servers how to treat messages (none, quarantine, reject) failing SPF or DKIM.	SY0-701::Day16 SY0-701 SY0-701::Domain4 SY0-701::4.4 MailSecurity
+What is the primary operational difference between SIEM and SOAR?	<b>SIEM:</b> Aggregates, normalizes, and correlates log data to generate alerts.<br><br><b>SOAR:</b> Takes SIEM alerts and executes <b>automated incident response workflows (playbooks)</b> to mitigate threats without manual intervention.	SY0-701::Day16 SY0-701 SY0-701::Domain4 SY0-701::4.4 SecOps
+What is the difference between SAST and DAST in application security testing?	<b>SAST (Static Application Security Testing):</b> White-box testing analyzing source code *at rest* before compilation.<br><br><b>DAST (Dynamic Application Security Testing):</b> Black-box testing testing the application *while running* from an external attacker perspective.	SY0-701::Day16 SY0-701 SY0-701::Domain4 SY0-701::4.6 DevSecOps
+What is Software Composition Analysis (SCA)?	Automated scanning tool in DevSecOps that inspects open-source libraries and third-party dependencies in application code for known vulnerabilities (CVEs) and software licensing compliance issues.	SY0-701::Day16 SY0-701 SY0-701::Domain4 SY0-701::4.6 DevSecOps

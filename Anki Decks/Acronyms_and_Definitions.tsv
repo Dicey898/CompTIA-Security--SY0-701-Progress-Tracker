@@ -1,0 +1,33 @@
+#separator:tab
+#html:true
+#tags column:3
+What does CIA stand for in information security?	<b>Confidentiality, Integrity, and Availability</b>.	SY0-701 Acronyms Security+
+What does AAA stand for in network access control?	<b>Authentication, Authorization, and Accounting</b>.	SY0-701 Acronyms Security+
+What does EDR stand for and what is its role?	<b>Endpoint Detection and Response</b>: Continuous behavioral monitoring and automated threat containment on endpoints.	SY0-701 Acronyms Security+
+What does XDR stand for?	<b>Extended Detection and Response</b>: Multi-vector telemetry integration (endpoints, cloud, identity, network).	SY0-701 Acronyms Security+
+What does SIEM stand for?	<b>Security Information and Event Management</b>: Centralized log aggregation, normalization, correlation, and alerting.	SY0-701 Acronyms Security+
+What does SOAR stand for?	<b>Security Orchestration, Automation, and Response</b>: Automated incident mitigation workflows and playbooks.	SY0-701 Acronyms Security+
+What does PKI stand for?	<b>Public Key Infrastructure</b>: Framework of hardware, software, and policies managing digital certificates.	SY0-701 Acronyms Security+
+What does CRL stand for?	<b>Certificate Revocation List</b>: A static list of revoked certificates published by a CA.	SY0-701 Acronyms Security+
+What does OCSP stand for?	<b>Online Certificate Status Protocol</b>: Real-time query to check certificate validity status.	SY0-701 Acronyms Security+
+What does CSR stand for in PKI?	<b>Certificate Signing Request</b>: An application file sent to a CA containing the applicant's public key.	SY0-701 Acronyms Security+
+What does MFA stand for and what is its rule?	<b>Multi-Factor Authentication</b>: Requiring two or more factors from *different* authentication categories.	SY0-701 Acronyms Security+
+What does RBAC stand for?	<b>Role-Based Access Control</b>: Permissions assigned to defined job roles rather than individual users.	SY0-701 Acronyms Security+
+What does ABAC stand for?	<b>Attribute-Based Access Control</b>: Dynamic permissions evaluated using subject, object, action, and environment attributes.	SY0-701 Acronyms Security+
+What does MAC stand for in access control models?	<b>Mandatory Access Control</b>: Operating system assigns access based on fixed security clearance labels.	SY0-701 Acronyms Security+
+What does DAC stand for in access control models?	<b>Discretionary Access Control</b>: Resource owner determines permissions.	SY0-701 Acronyms Security+
+What does DLP stand for?	<b>Data Loss Prevention</b>: Systems that detect and block unauthorized transmission of sensitive data.	SY0-701 Acronyms Security+
+What does WAF stand for and at what layer does it operate?	<b>Web Application Firewall</b>: Operates at <b>Layer 7</b> to protect web servers from HTTP attacks (SQLi, XSS).	SY0-701 Acronyms Security+
+What does ZTNA stand for?	<b>Zero Trust Network Access</b>: Secure access model enforcing explicit verification before granting access to specific applications.	SY0-701 Acronyms Security+
+What does SAST stand for in application security?	<b>Static Application Security Testing</b>: White-box analysis of source code at rest without executing it.	SY0-701 Acronyms Security+
+What does DAST stand for in application security?	<b>Dynamic Application Security Testing</b>: Black-box testing of a running application from outside.	SY0-701 Acronyms Security+
+What does CVSS stand for?	<b>Common Vulnerability Scoring System</b>: Standardized metric (0.0 to 10.0) measuring vulnerability severity.	SY0-701 Acronyms Security+
+What does SAML stand for?	<b>Security Assertion Markup Language</b>: XML-based standard for federated single sign-on (SSO).	SY0-701 Acronyms Security+
+What does OIDC stand for?	<b>OpenID Connect</b>: An identity authentication layer built on top of OAuth 2.0 using JWTs.	SY0-701 Acronyms Security+
+What does RTO stand for?	<b>Recovery Time Objective</b>: Maximum allowable system outage duration after disaster.	SY0-701 Acronyms Security+
+What does RPO stand for?	<b>Recovery Point Objective</b>: Maximum acceptable data loss measured back in time from outage.	SY0-701 Acronyms Security+
+What does MTBF stand for?	<b>Mean Time Between Failures</b>: Average operational lifespan between hardware failures.	SY0-701 Acronyms Security+
+What does MTTR stand for?	<b>Mean Time to Repair</b>: Average time taken to fix or restore a failed system.	SY0-701 Acronyms Security+
+What does SLA stand for?	<b>Service Level Agreement</b>: Contractual guarantee of service performance and uptime.	SY0-701 Acronyms Security+
+What does ISA stand for in enterprise agreements?	<b>Interconnection Security Agreement</b>: Technical agreement specifying requirements for interconnecting partner networks.	SY0-701 Acronyms Security+
+What does CAB stand for in change management?	<b>Change Advisory Board</b>: Committee that reviews and approves proposed system changes.	SY0-701 Acronyms Security+

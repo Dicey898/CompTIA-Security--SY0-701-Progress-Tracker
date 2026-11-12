@@ -1,0 +1,85 @@
+# CompTIA Security+ SY0-701 Acronym Master List
+
+- **AAA:** Authentication, Authorization, and Accounting
+- **ABAC:** Attribute-Based Access Control
+- **ACL:** Access Control List
+- **AES:** Advanced Encryption Standard
+- **ALE:** Annualized Loss Expectancy
+- **AP:** Access Point
+- **APT:** Advanced Persistent Threat
+- **ARO:** Annualized Rate of Occurrence
+- **AUP:** Acceptable Use Policy
+- **AV:** Asset Value
+- **BIA:** Business Impact Analysis
+- **CA:** Certificate Authority
+- **CAB:** Change Advisory Board
+- **CASB:** Cloud Access Security Broker
+- **CIA:** Confidentiality, Integrity, Availability
+- **CIS:** Center for Internet Security
+- **CRL:** Certificate Revocation List
+- **CSR:** Certificate Signing Request
+- **CSRF:** Cross-Site Request Forgery
+- **CVSS:** Common Vulnerability Scoring System
+- **DAC:** Discretionary Access Control
+- **DAST:** Dynamic Application Security Testing
+- **DDoS:** Distributed Denial of Service
+- **DLP:** Data Loss Prevention
+- **DPO:** Data Protection Officer
+- **DR:** Disaster Recovery
+- **EDR:** Endpoint Detection and Response
+- **EF:** Exposure Factor
+- **EOL / EOSL:** End of Life / End of Service Life
+- **GDPR:** General Data Protection Regulation
+- **HOTP:** HMAC-based One-Time Password
+- **IAM:** Identity and Access Management
+- **IaaS:** Infrastructure as a Service
+- **IdP:** Identity Provider
+- **IOC:** Indicator of Compromise
+- **IPS / IDS:** Intrusion Prevention System / Intrusion Detection System
+- **IPsec:** Internet Protocol Security
+- **ISA:** Interconnection Security Agreement
+- **JSON / JWT:** JavaScript Object Notation / JSON Web Token
+- **KDC:** Key Distribution Center
+- **MAC:** Mandatory Access Control (or Media Access Control)
+- **MFA:** Multi-Factor Authentication
+- **MOU / MOA:** Memorandum of Understanding / Memorandum of Agreement
+- **MTBF:** Mean Time Between Failures
+- **MTTR:** Mean Time to Repair
+- **NDA:** Non-Disclosure Agreement
+- **NGFW:** Next-Generation Firewall
+- **NIST:** National Institute of Standards and Technology
+- **OCSP:** Online Certificate Status Protocol
+- **OIDC:** OpenID Connect
+- **PaaS:** Platform as a Service
+- **PAM:** Privileged Access Management
+- **PCI DSS:** Payment Card Industry Data Security Standard
+- **PFS:** Perfect Forward Secrecy
+- **PKI:** Public Key Infrastructure
+- **RA:** Registration Authority
+- **RAID:** Redundant Array of Independent Disks
+- **RBAC:** Role-Based Access Control
+- **RFC:** Request for Change (or Request for Comments)
+- **RPO:** Recovery Point Objective
+- **RTO:** Recovery Time Objective
+- **SaaS:** Software as a Service
+- **SAML:** Security Assertion Markup Language
+- **SAST:** Static Application Security Testing
+- **SIEM:** Security Information and Event Management
+- **SLA:** Service Level Agreement
+- **SLE:** Single Loss Expectancy
+- **SOAR:** Security Orchestration, Automation, and Response
+- **SOC:** Security Operations Center (or System and Organization Controls)
+- **SPF:** Sender Policy Framework
+- **SQLi:** Structured Query Language Injection
+- **SSO:** Single Sign-On
+- **SSRF:** Server-Side Request Forgery
+- **STIG:** Security Technical Implementation Guide
+- **TACACS+:** Terminal Access Controller Access-Control System Plus
+- **TLS:** Transport Layer Security
+- **TOTP:** Time-based One-Time Password
+- **VLAN:** Virtual Local Area Network
+- **VPN:** Virtual Private Network
+- **WAF:** Web Application Firewall
+- **XDR:** Extended Detection and Response
+- **XSS:** Cross-Site Scripting
+- **ZTNA:** Zero Trust Network Access
