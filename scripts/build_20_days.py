@@ -66,9 +66,16 @@ def get_20_day_mapping():
         "video_indices": [1, 2, 3, 4, 5, 6, 7],
         "vault_notes": [
             "01 - Domain 1 - General Security Concepts/1.1 - Security Controls & Types.md",
-            "01 - Domain 1 - General Security Concepts/1.2 - Fundamental Security Concepts & Zero Trust.md"
+            "01 - Domain 1 - General Security Concepts/1.2 - Fundamental Security Concepts & Zero Trust.md",
+            "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 001 - SY0-701 Exam Structure, Strategy & PBQ Mastery.md",
+            "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 002 - Security Controls - Categories & Functional Types.md",
+            "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 003 - The CIA Triad - Deep-Dive & Safeguards.md",
+            "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 004 - Non-Repudiation - Digital Signatures & Cryptographic Proof.md",
+            "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 005 - AAA Framework - Identification & Authentication Factors.md",
+            "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 006 - Gap Analysis - Baselines, Benchmarking & Frameworks.md",
+            "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 007 - Zero Trust Architecture - NIST SP 800-207 & Planes.md"
         ],
-        "cards": [c for c in d1 if any(k in c[2] for k in ["1.1", "CIA", "NonRepudiation", "AAA", "ZeroTrust"])]
+        "cards": [c for c in d1 if any(k in c[2] for k in ["1.1", "CIA", "NonRepudiation", "AAA", "ZeroTrust", "GapAnalysis"])]
     }
     
     # Day 02: Physical Security, Deception & Change Management
@@ -428,8 +435,16 @@ Refer directly to the comprehensive study notes in your vault:
 2. *Did you encounter any acronyms or ports today that need drilling? Check [[06 - Reference and Cheat Sheets/CompTIA Security+ SY0-701 Acronym Master List|Acronym Master List]].*
 3. *Have you completed your Anki reviews for today?*
 """
-        with open(note_path, "w", encoding="utf-8") as nf:
-            nf.write(note_content)
+        if day_int == 1 and os.path.exists(note_path):
+            with open(note_path, "r", encoding="utf-8") as existing_f:
+                if "Day 01 - Deep Dives" in existing_f.read():
+                    pass  # Keep the rich custom hub note
+                else:
+                    with open(note_path, "w", encoding="utf-8") as nf:
+                        nf.write(note_content)
+        else:
+            with open(note_path, "w", encoding="utf-8") as nf:
+                nf.write(note_content)
             
     print("Generated 20 balanced daily study notes and 20 daily TSVs.")
 

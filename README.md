@@ -116,3 +116,4 @@ python scripts/build_all.py
 - **Professor James Messer:** Course materials are mapped to [Professor Messer's free CompTIA SY0-701 Security+ Training Course](https://www.youtube.com/playlist?list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv). All video rights belong to Professor Messer.
 - **CompTIA®:** CompTIA® and Security+® are registered trademarks of the Computing Technology Industry Association. This repository is an independent study aid and is not officially affiliated with or endorsed by CompTIA.
 - **Content:** These materials are original study syntheses and conceptual notes designed for education and active recall under fair use. No braindumps or proprietary exam questions are included.
+
