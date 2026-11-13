@@ -306,10 +306,70 @@ PKI is the comprehensive system of hardware, software, policies, and procedures 
 
 def get_domain1_flashcards():
     cards = [
-        # 1.1 Security Controls
+        # =========================================================================
+        # 1.1 Security Controls - Categories (Enumeration & Individual Breakdowns)
+        # =========================================================================
         (
             "What are the four primary categories of security controls defined in CompTIA Security+ SY0-701?",
-            "1. <b>Technical (Logical):</b> Enforced by technology (firewalls, encryption, ACLs).<br>2. <b>Managerial (Administrative):</b> Policies, procedures, risk management.<br>3. <b>Operational:</b> Executed by humans in daily routines (training, guard tours).<br>4. <b>Physical:</b> Real-world tangible barriers (locks, fences, bollards).",
+            "1. <b>Technical (Logical)</b><br>2. <b>Managerial (Administrative)</b><br>3. <b>Operational</b><br>4. <b>Physical</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is a Technical (Logical) security control?",
+            "A security control implemented and enforced by automated hardware, software, or firmware systems.<br><br><b>Examples:</b> Firewalls, IDS/IPS, Access Control Lists (ACLs), endpoint encryption, antivirus software.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is a Managerial (Administrative) security control?",
+            "A security control that provides strategic guidance, administrative oversight, and governance for managing cybersecurity risks and organizational policies.<br><br><b>Examples:</b> Acceptable Use Policies (AUP), risk assessments, vulnerability management plans, third-party vendor audits.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is an Operational security control?",
+            "A security control implemented and executed primarily by people during day-to-day organizational procedures and human practices.<br><br><b>Examples:</b> Security awareness training, periodic access reviews, backup verification procedures, guard patrols.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is a Physical security control?",
+            "A security control that establishes tangible, real-world physical barriers or safeguards to protect hardware, facilities, and personnel from physical contact or unauthorized physical access.<br><br><b>Examples:</b> Door locks, perimeter fencing, security lighting, bollards, access control vestibules (mantraps), CCTV.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        # =========================================================================
+        # 1.1 Security Controls - Functional Types (Enumeration & Individual Breakdowns)
+        # =========================================================================
+        (
+            "What are the six primary functional types (control functions) of security controls in CompTIA Security+ SY0-701?",
+            "1. <b>Preventive</b><br>2. <b>Deterrent</b><br>3. <b>Detective</b><br>4. <b>Corrective</b><br>5. <b>Compensating</b><br>6. <b>Directive</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is the primary function and purpose of a Preventive security control?",
+            "Proactively blocks, prevents, or stops an unauthorized action or security incident <i>before</i> it can occur.<br><br><b>Examples:</b> Firewall blocking rules, Intrusion Prevention Systems (IPS), biometric locks, principle of least privilege.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is the primary function and purpose of a Deterrent security control?",
+            "Discourages potential attackers by visibly signaling defenses and the threat of consequences or detection, reducing the likelihood of an attack attempt.<br><br><b>Examples:</b> Warning signs ('Authorized Personnel Only / Violators Will Be Prosecuted'), visible CCTV cameras, security lighting, guard dogs.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is the primary function and purpose of a Detective security control?",
+            "Identifies, discovers, and alerts on security events, policy violations, or unauthorized actions <i>during or after</i> they occur.<br><br><b>Examples:</b> Intrusion Detection Systems (IDS), log reviews, audit trails, security cameras (recorded footage review), motion sensors.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is the primary function and purpose of a Corrective security control?",
+            "Mitigates damage, repairs harm, and restores affected systems or operations to a normal, secure state <i>after</i> an incident is detected.<br><br><b>Examples:</b> Restoring clean data from backups, terminating a malicious process, quarantining malware, applying a security patch.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is the primary function and purpose of a Compensating security control?",
+            "An alternative or substitute safeguard implemented to satisfy a security requirement when a primary control is unfeasible, impractical, or too costly.<br><br><b>Examples:</b> Placing an unpatchable legacy OT machine on an isolated VLAN with strict network segmentation and dedicated monitoring.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+        ),
+        (
+            "What is the primary function and purpose of a Directive security control?",
+            "Specifies required, acceptable, or prohibited human actions through formal administrative policies, mandates, or behavioral rules.<br><br><b>Examples:</b> Acceptable Use Policy (AUP), Clean Desk Policy mandates, mandatory compliance guidelines.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
@@ -317,25 +377,27 @@ def get_domain1_flashcards():
             "<b>Preventive Control:</b> Proactively stops a security incident before it can happen (e.g., firewall rule, IPS, door lock).<br><br><b>Detective Control:</b> Identifies and alerts on security events during or after they occur (e.g., security camera footage review, IDS, log audit).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
+        # =========================================================================
+        # 1.2 Fundamental Security Concepts - CIA Triad (Enumeration & Breakdowns)
+        # =========================================================================
         (
-            "What is a Compensating security control?",
-            "An alternative security measure deployed to reduce risk when a primary security control cannot be implemented (e.g., placing an unpatchable legacy industrial machine on an isolated VLAN with strict monitoring).",
-            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+            "What are the three core pillars of the CIA Triad?",
+            "1. <b>Confidentiality</b><br>2. <b>Integrity</b><br>3. <b>Availability</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
         (
-            "What type of control function is a 'Warning: Authorized Personnel Only' sign?",
-            "A <b>Deterrent</b> control (it discourages would-be attackers by signaling potential consequences, though it does not physically stop them).",
-            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+            "What is Confidentiality in the CIA Triad, and what are its primary safeguards?",
+            "Ensures that sensitive information is protected from unauthorized viewing, access, or disclosure.<br><br><b>Primary Safeguards:</b> Symmetric/asymmetric encryption (AES-256, TLS 1.3), Access Control Lists (ACLs), multi-factor authentication (MFA), steganography.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
         (
-            "What type of control function is restoring a database from a known-good backup after ransomware?",
-            "A <b>Corrective</b> control (it reverses the impact of an incident and restores normal operational functionality).",
-            "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
+            "What is Integrity in the CIA Triad, and what are its primary safeguards?",
+            "Ensures that information and systems are accurate, complete, and protected against unauthorized modification, alteration, or tampering.<br><br><b>Primary Safeguards:</b> Cryptographic hashing (SHA-256), digital signatures, Message Authentication Codes (HMAC), File Integrity Monitoring (FIM).",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
-        # 1.2 Fundamental Security Concepts & Zero Trust
         (
-            "Explain the three legs of the CIA Triad with one primary security safeguard for each.",
-            "1. <b>Confidentiality:</b> Prevents unauthorized disclosure. Safeguard: <i>Encryption (AES-256, TLS 1.3), Access Controls</i>.<br>2. <b>Integrity:</b> Prevents unauthorized modification. Safeguard: <i>Hashing (SHA-256) & Digital Signatures</i>.<br>3. <b>Availability:</b> Ensures timely and reliable access. Safeguard: <i>Redundancy, RAID, Backups, Clustering</i>.",
+            "What is Availability in the CIA Triad, and what are its primary safeguards?",
+            "Ensures that authorized users have timely, reliable, and uninterrupted access to information, systems, and resources when needed.<br><br><b>Primary Safeguards:</b> Redundancy, RAID storage, high-availability clustering, uninterruptible power supplies (UPS), fault tolerance, routine backups.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
         (
@@ -343,6 +405,9 @@ def get_domain1_flashcards():
             "<b>File Integrity Monitoring (FIM)</b> continuously monitors and computes cryptographic hashes of critical OS binaries and configuration files against a known-good baseline to detect unauthorized tampering or malware.<br><br>It strictly enforces <b>Integrity</b>.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
+        # =========================================================================
+        # 1.2 Fundamental Security Concepts - Non-Repudiation
+        # =========================================================================
         (
             "What is Non-Repudiation, and how is it cryptographically achieved?",
             "<b>Non-Repudiation</b> guarantees that a sender cannot deny having sent a message or initiated an action.<br><br>It is achieved using <b>Asymmetric Digital Signatures</b>: the sender encrypts a hash of the message with their <b>private key</b>. The recipient verifies it with the sender's <b>public key</b>.",
@@ -353,14 +418,65 @@ def get_domain1_flashcards():
             "1. <b>Hashing alone:</b> Proves integrity, but anyone can calculate the hash of a message; it does not prove origin.<br>2. <b>Symmetric encryption:</b> Both sender and recipient share the <i>identical</i> secret key, meaning either party could have created the ciphertext.<br><br>Only <b>Asymmetric Digital Signatures</b> guarantee non-repudiation because only the sender possesses the unique Private Key.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 NonRepudiation"
         ),
+        # =========================================================================
+        # 1.2 Fundamental Security Concepts - I-AAA Framework (Enumeration & Breakdowns)
+        # =========================================================================
         (
-            "What are the four components of the I-AAA identity framework?",
-            "1. <b>Identification:</b> Claiming an identity (username, badge number).<br>2. <b>Authentication:</b> Proving the identity claim (password, biometrics, hardware token).<br>3. <b>Authorization:</b> Determining access rights and permissions (least privilege, RBAC).<br>4. <b>Accounting:</b> Logging and auditing actions, timestamps, and resource consumption.",
+            "What are the four components of the I-AAA identity framework in sequence?",
+            "1. <b>Identification</b><br>2. <b>Authentication</b><br>3. <b>Authorization</b><br>4. <b>Accounting</b>",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
+            "In the I-AAA identity framework, what is Identification?",
+            "The initial step where an entity claims an identity to a system.<br><br><b>Examples:</b> Entering a username, presenting an employee badge number, entering an email address.<br><i>Note: Identification does NOT prove identity; it merely asserts it.</i>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        (
+            "In the I-AAA identity framework, what is Authentication?",
+            "The step where an entity proves their claimed identity by supplying one or more verified credentials.<br><br><b>Examples:</b> Providing a password, scanning a fingerprint, entering a TOTP authenticator code.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        (
+            "In the I-AAA identity framework, what is Authorization?",
+            "The process of determining and enforcing what resources, systems, or actions an authenticated identity is permitted to access.<br><br><b>Examples:</b> Role-Based Access Control (RBAC), file permissions (Read/Write/Execute), administrative privileges.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        (
+            "In the I-AAA identity framework, what is Accounting?",
+            "The continuous tracking, logging, and auditing of user actions, session durations, and resource consumption to ensure accountability.<br><br><b>Examples:</b> Authentication audit logs, Syslog, firewall connection records, SIEM ingestion.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        # =========================================================================
+        # 1.2 Fundamental Security Concepts - Authentication Factors (Enumeration & Breakdowns)
+        # =========================================================================
+        (
             "What are the five recognized factors of authentication in identity security?",
-            "1. <b>Something You Know:</b> Passwords, PINs, passphrases.<br>2. <b>Something You Have:</b> Smart cards, hardware tokens (YubiKey), TOTP authenticator apps.<br>3. <b>Something You Are (Biometrics):</b> Fingerprint, facial recognition, iris, retina.<br>4. <b>Somewhere You Are:</b> Geolocation, IP geofencing.<br>5. <b>Something You Do:</b> Behavioral dynamics (keystroke cadence, gait).",
+            "1. <b>Something You Know</b><br>2. <b>Something You Have</b><br>3. <b>Something You Are</b><br>4. <b>Somewhere You Are</b><br>5. <b>Something You Do</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        (
+            "In authentication, what is the 'Something You Know' factor?",
+            "A knowledge-based credential that the user memorizes and holds in their mind.<br><br><b>Examples:</b> Passwords, PINs, passphrases, answers to security questions (KBA).",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        (
+            "In authentication, what is the 'Something You Have' factor?",
+            "A possession-based credential represented by a physical object or device in the user's possession.<br><br><b>Examples:</b> Smart cards, hardware tokens (YubiKey), USB dongles, smartphone running a TOTP authenticator app.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        (
+            "In authentication, what is the 'Something You Are' factor?",
+            "A biological or physical characteristic unique to the human body (biometrics).<br><br><b>Examples:</b> Fingerprint scan, facial recognition, iris scan, retina scan, voiceprint.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        (
+            "In authentication, what is the 'Somewhere You Are' factor?",
+            "A location-based attribute that verifies the physical or geographic location of the user attempting access.<br><br><b>Examples:</b> GPS geolocation coordinates, IP geofencing, wireless access point proximity.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
+        ),
+        (
+            "In authentication, what is the 'Something You Do' factor?",
+            "A behavioral biometric characteristic based on unique, measurable patterns of human physical action or cadence.<br><br><b>Examples:</b> Keystroke typing dynamics/cadence, signature velocity, walking gait analysis.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
@@ -368,11 +484,17 @@ def get_domain1_flashcards():
             "Because both credentials belong to the <b>same authentication factor</b> ('Something You Know'). True MFA strictly requires credentials from <b>two or more DIFFERENT factor categories</b> (e.g., password [know] + authenticator token [have]).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
+        # =========================================================================
+        # 1.2 Fundamental Security Concepts - Gap Analysis
+        # =========================================================================
         (
             "What is a security Gap Analysis, and what two states does it compare?",
             "A structured evaluation comparing an organization's <b>Current State</b> (existing security controls, posture, and configurations) against a <b>Desired Future State</b> (a target standard or regulation such as NIST CSF 2.0, CIS Controls v8, or ISO 27001) to identify missing controls and guide remediation.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 GapAnalysis"
         ),
+        # =========================================================================
+        # 1.2 Fundamental Security Concepts - Zero Trust Architecture (Enumeration & Breakdowns)
+        # =========================================================================
         (
             "What is the foundational philosophy of Zero Trust Architecture?",
             "<b>'Never trust, always verify.'</b> It eliminates implicit trust based on network location (inside vs. outside perimeter), assumes breach, verifies every access attempt explicitly, and enforces least privilege access.",
@@ -385,7 +507,22 @@ def get_domain1_flashcards():
         ),
         (
             "What are the two functional sub-components of the Policy Decision Point (PDP) in NIST SP 800-207 Zero Trust?",
-            "1. <b>Policy Engine (PE):</b> The decision-making brain that evaluates user identity, device posture, location, and threat intelligence to determine whether to allow or deny access.<br>2. <b>Policy Administrator (PA):</b> The control plane executor that issues dynamic commands to the Policy Enforcement Point (PEP) to establish or terminate communication channels.",
+            "1. <b>Policy Engine (PE)</b><br>2. <b>Policy Administrator (PA)</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
+        ),
+        (
+            "In NIST SP 800-207 Zero Trust, what is the role of the Policy Engine (PE)?",
+            "The decision-making component of the Policy Decision Point (PDP). It evaluates enterprise access rules against contextual inputs (user identity, device posture, location, threat intelligence) to make the ultimate decision whether access should be granted, denied, or revoked.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
+        ),
+        (
+            "In NIST SP 800-207 Zero Trust, what is the role of the Policy Administrator (PA)?",
+            "The control plane execution component of the Policy Decision Point (PDP). Upon receiving a decision from the Policy Engine, the PA issues dynamic commands to the Policy Enforcement Point (PEP) to establish, modify, or terminate the communication channel.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
+        ),
+        (
+            "In NIST SP 800-207 Zero Trust, what is the role of the Policy Enforcement Point (PEP)?",
+            "The data plane component that directly intercepts, monitors, and terminates network connections between a subject and an enterprise resource based on commands from the Policy Administrator (PA).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
         ),
         (
