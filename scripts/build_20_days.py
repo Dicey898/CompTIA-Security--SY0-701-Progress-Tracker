@@ -75,7 +75,7 @@ def get_20_day_mapping():
             "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 006 - Gap Analysis - Baselines, Benchmarking & Frameworks.md",
             "00 - 20-Day Study Plan/Day 01 - Deep Dives/Video 007 - Zero Trust Architecture - NIST SP 800-207 & Planes.md"
         ],
-        "cards": [c for c in d1 if any(k in c[2] for k in ["1.1", "CIA", "NonRepudiation", "AAA", "ZeroTrust", "GapAnalysis", "ExamStrategy"])]
+        "cards": [c for c in d1 if any(k in c[2] for k in ["1.1", "CIA", "NonRepudiation", "AAA", "ZeroTrust", "GapAnalysis"])]
     }
     
     # Day 02: Physical Security, Deception & Change Management
