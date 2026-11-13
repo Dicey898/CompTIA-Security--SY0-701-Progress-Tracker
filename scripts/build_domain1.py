@@ -316,22 +316,22 @@ def get_domain1_flashcards():
         ),
         (
             "What is a Technical (Logical) security control?",
-            "A security control implemented and enforced by automated hardware, software, or firmware systems.<br><br><b>Examples:</b> Firewalls, IDS/IPS, Access Control Lists (ACLs), endpoint encryption, antivirus software.",
+            "Enforced by automated technology, software, or hardware systems (e.g., firewalls, ACLs, encryption).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
             "What is a Managerial (Administrative) security control?",
-            "A security control that provides strategic guidance, administrative oversight, and governance for managing cybersecurity risks and organizational policies.<br><br><b>Examples:</b> Acceptable Use Policies (AUP), risk assessments, vulnerability management plans, third-party vendor audits.",
+            "Administrative oversight, governance, and risk policies (e.g., AUP, risk assessments, vetting).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
             "What is an Operational security control?",
-            "A security control implemented and executed primarily by people during day-to-day organizational procedures and human practices.<br><br><b>Examples:</b> Security awareness training, periodic access reviews, backup verification procedures, guard patrols.",
+            "Executed by people during day-to-day human routines (e.g., awareness training, guard patrols).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
             "What is a Physical security control?",
-            "A security control that establishes tangible, real-world physical barriers or safeguards to protect hardware, facilities, and personnel from physical contact or unauthorized physical access.<br><br><b>Examples:</b> Door locks, perimeter fencing, security lighting, bollards, access control vestibules (mantraps), CCTV.",
+            "Tangible real-world barriers protecting hardware and facilities (e.g., door locks, fences, bollards).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         # =========================================================================
@@ -343,38 +343,38 @@ def get_domain1_flashcards():
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
-            "What is the primary function and purpose of a Preventive security control?",
-            "Proactively blocks, prevents, or stops an unauthorized action or security incident <i>before</i> it can occur.<br><br><b>Examples:</b> Firewall blocking rules, Intrusion Prevention Systems (IPS), biometric locks, principle of least privilege.",
+            "What is the primary function of a Preventive security control?",
+            "Stops an attack or unauthorized event before it can occur (e.g., firewall rule, IPS, lock).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
-            "What is the primary function and purpose of a Deterrent security control?",
-            "Discourages potential attackers by visibly signaling defenses and the threat of consequences or detection, reducing the likelihood of an attack attempt.<br><br><b>Examples:</b> Warning signs ('Authorized Personnel Only / Violators Will Be Prosecuted'), visible CCTV cameras, security lighting, guard dogs.",
+            "What is the primary function of a Deterrent security control?",
+            "Discourages attackers by signaling active defenses or consequences (e.g., warning sign, guard dog).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
-            "What is the primary function and purpose of a Detective security control?",
-            "Identifies, discovers, and alerts on security events, policy violations, or unauthorized actions <i>during or after</i> they occur.<br><br><b>Examples:</b> Intrusion Detection Systems (IDS), log reviews, audit trails, security cameras (recorded footage review), motion sensors.",
+            "What is the primary function of a Detective security control?",
+            "Discovers and alerts on security events during or after occurrence (e.g., IDS, audit logs).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
-            "What is the primary function and purpose of a Corrective security control?",
-            "Mitigates damage, repairs harm, and restores affected systems or operations to a normal, secure state <i>after</i> an incident is detected.<br><br><b>Examples:</b> Restoring clean data from backups, terminating a malicious process, quarantining malware, applying a security patch.",
+            "What is the primary function of a Corrective security control?",
+            "Reverses damage and restores normal operations after an incident (e.g., backup restore, patch).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
-            "What is the primary function and purpose of a Compensating security control?",
-            "An alternative or substitute safeguard implemented to satisfy a security requirement when a primary control is unfeasible, impractical, or too costly.<br><br><b>Examples:</b> Placing an unpatchable legacy OT machine on an isolated VLAN with strict network segmentation and dedicated monitoring.",
+            "What is the primary function of a Compensating security control?",
+            "An alternative safeguard deployed when a primary control is unfeasible (e.g., VLAN isolation).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
-            "What is the primary function and purpose of a Directive security control?",
-            "Specifies required, acceptable, or prohibited human actions through formal administrative policies, mandates, or behavioral rules.<br><br><b>Examples:</b> Acceptable Use Policy (AUP), Clean Desk Policy mandates, mandatory compliance guidelines.",
+            "What is the primary function of a Directive security control?",
+            "Mandates required human behavior through formal policy rules (e.g., Acceptable Use Policy).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         (
             "What is the difference between a Preventive control and a Detective control?",
-            "<b>Preventive Control:</b> Proactively stops a security incident before it can happen (e.g., firewall rule, IPS, door lock).<br><br><b>Detective Control:</b> Identifies and alerts on security events during or after they occur (e.g., security camera footage review, IDS, log audit).",
+            "<b>Preventive</b> stops attacks beforehand; <b>Detective</b> alerts on events during or after.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.1 SecurityControls"
         ),
         # =========================================================================
@@ -386,23 +386,23 @@ def get_domain1_flashcards():
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
         (
-            "What is Confidentiality in the CIA Triad, and what are its primary safeguards?",
-            "Ensures that sensitive information is protected from unauthorized viewing, access, or disclosure.<br><br><b>Primary Safeguards:</b> Symmetric/asymmetric encryption (AES-256, TLS 1.3), Access Control Lists (ACLs), multi-factor authentication (MFA), steganography.",
+            "What is Confidentiality in the CIA Triad?",
+            "Prevents unauthorized disclosure or viewing of sensitive data (e.g., encryption, ACLs).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
         (
-            "What is Integrity in the CIA Triad, and what are its primary safeguards?",
-            "Ensures that information and systems are accurate, complete, and protected against unauthorized modification, alteration, or tampering.<br><br><b>Primary Safeguards:</b> Cryptographic hashing (SHA-256), digital signatures, Message Authentication Codes (HMAC), File Integrity Monitoring (FIM).",
+            "What is Integrity in the CIA Triad?",
+            "Prevents unauthorized modification or tampering of data (e.g., hashing, digital signatures).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
         (
-            "What is Availability in the CIA Triad, and what are its primary safeguards?",
-            "Ensures that authorized users have timely, reliable, and uninterrupted access to information, systems, and resources when needed.<br><br><b>Primary Safeguards:</b> Redundancy, RAID storage, high-availability clustering, uninterruptible power supplies (UPS), fault tolerance, routine backups.",
+            "What is Availability in the CIA Triad?",
+            "Ensures timely, reliable resource access for authorized users (e.g., redundancy, RAID, backups).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
         (
             "What is File Integrity Monitoring (FIM), and which pillar of the CIA Triad does it enforce?",
-            "<b>File Integrity Monitoring (FIM)</b> continuously monitors and computes cryptographic hashes of critical OS binaries and configuration files against a known-good baseline to detect unauthorized tampering or malware.<br><br>It strictly enforces <b>Integrity</b>.",
+            "Hashes critical OS files to detect unauthorized changes; enforces <b>Integrity</b>.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 CIA_Triad"
         ),
         # =========================================================================
@@ -410,12 +410,12 @@ def get_domain1_flashcards():
         # =========================================================================
         (
             "What is Non-Repudiation, and how is it cryptographically achieved?",
-            "<b>Non-Repudiation</b> guarantees that a sender cannot deny having sent a message or initiated an action.<br><br>It is achieved using <b>Asymmetric Digital Signatures</b>: the sender encrypts a hash of the message with their <b>private key</b>. The recipient verifies it with the sender's <b>public key</b>.",
+            "Proves a sender cannot deny an action, achieved via <b>asymmetric digital signatures</b> (private key signs, public key verifies).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 NonRepudiation"
         ),
         (
             "Why can neither a cryptographic hash nor symmetric encryption provide Non-Repudiation?",
-            "1. <b>Hashing alone:</b> Proves integrity, but anyone can calculate the hash of a message; it does not prove origin.<br>2. <b>Symmetric encryption:</b> Both sender and recipient share the <i>identical</i> secret key, meaning either party could have created the ciphertext.<br><br>Only <b>Asymmetric Digital Signatures</b> guarantee non-repudiation because only the sender possesses the unique Private Key.",
+            "Hashes lack origin proof, and symmetric keys are shared; only an asymmetric private key is uniquely held.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 NonRepudiation"
         ),
         # =========================================================================
@@ -428,22 +428,22 @@ def get_domain1_flashcards():
         ),
         (
             "In the I-AAA identity framework, what is Identification?",
-            "The initial step where an entity claims an identity to a system.<br><br><b>Examples:</b> Entering a username, presenting an employee badge number, entering an email address.<br><i>Note: Identification does NOT prove identity; it merely asserts it.</i>",
+            "Claiming an identity to a system without verification (e.g., username, badge ID).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
             "In the I-AAA identity framework, what is Authentication?",
-            "The step where an entity proves their claimed identity by supplying one or more verified credentials.<br><br><b>Examples:</b> Providing a password, scanning a fingerprint, entering a TOTP authenticator code.",
+            "Proving claimed identity with valid credentials (e.g., password, biometrics, TOTP).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
             "In the I-AAA identity framework, what is Authorization?",
-            "The process of determining and enforcing what resources, systems, or actions an authenticated identity is permitted to access.<br><br><b>Examples:</b> Role-Based Access Control (RBAC), file permissions (Read/Write/Execute), administrative privileges.",
+            "Determining granted permissions and access rights (e.g., RBAC, read/write privileges).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
             "In the I-AAA identity framework, what is Accounting?",
-            "The continuous tracking, logging, and auditing of user actions, session durations, and resource consumption to ensure accountability.<br><br><b>Examples:</b> Authentication audit logs, Syslog, firewall connection records, SIEM ingestion.",
+            "Logging and tracking user actions and sessions for auditability (e.g., Syslog, audit trails).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         # =========================================================================
@@ -456,32 +456,32 @@ def get_domain1_flashcards():
         ),
         (
             "In authentication, what is the 'Something You Know' factor?",
-            "A knowledge-based credential that the user memorizes and holds in their mind.<br><br><b>Examples:</b> Passwords, PINs, passphrases, answers to security questions (KBA).",
+            "Knowledge-based credentials memorized by the user (e.g., password, PIN, passphrase).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
             "In authentication, what is the 'Something You Have' factor?",
-            "A possession-based credential represented by a physical object or device in the user's possession.<br><br><b>Examples:</b> Smart cards, hardware tokens (YubiKey), USB dongles, smartphone running a TOTP authenticator app.",
+            "Possession-based physical items or devices (e.g., smart card, YubiKey, authenticator app).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
             "In authentication, what is the 'Something You Are' factor?",
-            "A biological or physical characteristic unique to the human body (biometrics).<br><br><b>Examples:</b> Fingerprint scan, facial recognition, iris scan, retina scan, voiceprint.",
+            "Inherent biological or physical characteristics (e.g., fingerprint, facial recognition, iris scan).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
             "In authentication, what is the 'Somewhere You Are' factor?",
-            "A location-based attribute that verifies the physical or geographic location of the user attempting access.<br><br><b>Examples:</b> GPS geolocation coordinates, IP geofencing, wireless access point proximity.",
+            "Geographic or physical location attributes (e.g., GPS coordinates, IP geofencing).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
             "In authentication, what is the 'Something You Do' factor?",
-            "A behavioral biometric characteristic based on unique, measurable patterns of human physical action or cadence.<br><br><b>Examples:</b> Keystroke typing dynamics/cadence, signature velocity, walking gait analysis.",
+            "Behavioral biometric patterns and cadence (e.g., typing dynamics, walking gait).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         (
             "Why is requiring both a password and a 6-digit numeric PIN NOT considered Multi-Factor Authentication (MFA)?",
-            "Because both credentials belong to the <b>same authentication factor</b> ('Something You Know'). True MFA strictly requires credentials from <b>two or more DIFFERENT factor categories</b> (e.g., password [know] + authenticator token [have]).",
+            "Both share the same factor ('Something You Know'); MFA requires two or more <i>different</i> factors.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 AAA"
         ),
         # =========================================================================
@@ -489,7 +489,7 @@ def get_domain1_flashcards():
         # =========================================================================
         (
             "What is a security Gap Analysis, and what two states does it compare?",
-            "A structured evaluation comparing an organization's <b>Current State</b> (existing security controls, posture, and configurations) against a <b>Desired Future State</b> (a target standard or regulation such as NIST CSF 2.0, CIS Controls v8, or ISO 27001) to identify missing controls and guide remediation.",
+            "Compares an organization's <b>Current State</b> against a <b>Desired Future State</b> to identify missing controls.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 GapAnalysis"
         ),
         # =========================================================================
@@ -497,12 +497,12 @@ def get_domain1_flashcards():
         # =========================================================================
         (
             "What is the foundational philosophy of Zero Trust Architecture?",
-            "<b>'Never trust, always verify.'</b> It eliminates implicit trust based on network location (inside vs. outside perimeter), assumes breach, verifies every access attempt explicitly, and enforces least privilege access.",
+            "<b>'Never trust, always verify'</b>: eliminates implicit trust, assumes breach, and validates every access attempt.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
         ),
         (
             "In Zero Trust Architecture, what is the difference between the PDP and the PEP?",
-            "<b>PDP (Policy Decision Point):</b> Located in the Control Plane; evaluates context, credentials, and policies to decide whether access is granted.<br><br><b>PEP (Policy Enforcement Point):</b> Located in the Data Plane; intercepts user traffic and enforces the PDP's decision.",
+            "<b>PDP (Control Plane)</b> decides access; <b>PEP (Data Plane)</b> intercepts and enforces access.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
         ),
         (
@@ -512,22 +512,22 @@ def get_domain1_flashcards():
         ),
         (
             "In NIST SP 800-207 Zero Trust, what is the role of the Policy Engine (PE)?",
-            "The decision-making component of the Policy Decision Point (PDP). It evaluates enterprise access rules against contextual inputs (user identity, device posture, location, threat intelligence) to make the ultimate decision whether access should be granted, denied, or revoked.",
+            "The decision-making brain of the PDP that evaluates policy and context to approve or deny access.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
         ),
         (
             "In NIST SP 800-207 Zero Trust, what is the role of the Policy Administrator (PA)?",
-            "The control plane execution component of the Policy Decision Point (PDP). Upon receiving a decision from the Policy Engine, the PA issues dynamic commands to the Policy Enforcement Point (PEP) to establish, modify, or terminate the communication channel.",
+            "The control plane executor that issues credentials and commands the PEP to establish or sever sessions.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
         ),
         (
             "In NIST SP 800-207 Zero Trust, what is the role of the Policy Enforcement Point (PEP)?",
-            "The data plane component that directly intercepts, monitors, and terminates network connections between a subject and an enterprise resource based on commands from the Policy Administrator (PA).",
+            "The data plane gateway that directly intercepts, monitors, and terminates user connections.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
         ),
         (
             "In Zero Trust Architecture, how does East-West traffic inspection differ from traditional North-South perimeter inspection?",
-            "<b>North-South Traffic:</b> Network packets crossing the perimeter between the external internet and internal network (handled by traditional firewalls).<br><br><b>East-West Traffic:</b> Lateral packets traveling between servers, containers, or workloads <i>within</i> the data center. Zero Trust uses <b>Microsegmentation</b> to inspect East-West traffic, preventing lateral movement if one node is compromised.",
+            "<b>North-South</b> crosses perimeter boundaries; <b>East-West</b> travels laterally between internal workloads via microsegmentation.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
         ),
         (
