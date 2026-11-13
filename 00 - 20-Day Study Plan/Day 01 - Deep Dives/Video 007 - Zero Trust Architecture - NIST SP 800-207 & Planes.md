@@ -101,3 +101,4 @@ Access decisions evaluate multi-dimensional context rather than static credentia
 2. Which plane carries the actual application payload traffic between client and server: the Control Plane or the Data Plane?
 3. What is the fundamental difference between North-South traffic and East-West traffic in enterprise security monitoring?
 4. How does Zero Trust's *Continuous Verification* concept differ from traditional perimeter-based session management?
+

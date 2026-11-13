@@ -13,7 +13,7 @@ Welcome to Day 01 of your 20-Day CompTIA Security+ (SY0-701) journey! Today esta
 - [ ] Read and annotate the core Domain 1 vault notes:
   - [[01 - Domain 1 - General Security Concepts/1.1 - Security Controls & Types|1.1 Security Controls & Types]]
   - [[01 - Domain 1 - General Security Concepts/1.2 - Fundamental Security Concepts & Zero Trust|1.2 Fundamental Security Concepts & Zero Trust]]
-- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day01_Security_Controls_CIA_Triad__Zero_Trust.tsv` (18 cards).
+- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day01_Security_Controls_CIA_Triad__Zero_Trust.tsv` (19 cards).
 - [ ] Complete the self-check recall challenge at the bottom of this note.
 
 ---
@@ -77,7 +77,7 @@ CompTIA questions describe a real-world scenario and ask you to classify the con
 
 ## 🗃️ Today's Anki Flashcard Deck
 - **File:** `Anki Decks/Daily Decks/Day01_Security_Controls_CIA_Triad__Zero_Trust.tsv`
-- **Card Count:** 18 high-yield cards (Expanded from 10 to cover all video topics)
+- **Card Count:** 19 high-yield cards (Optimized with bold memory triggers & mnemonics)
 - **Anki Tag Filter:** `tag:SY0-701::Day01`
 
 ### Sample Flashcards Added:

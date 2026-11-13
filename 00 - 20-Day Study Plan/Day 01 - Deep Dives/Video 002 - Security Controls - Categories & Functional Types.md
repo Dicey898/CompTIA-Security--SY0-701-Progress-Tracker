@@ -122,3 +122,4 @@ CompTIA examination questions frequently ask you to identify a control that fits
 2. How does a *Preventive* control differ from a *Deterrent* control in terms of actual physical or logical capability?
 3. What is the difference between an *Operational* control and a *Managerial* control?
 4. Identify both the Category and Function of an Automated File Integrity Monitoring (FIM) tool that checks hashes of `/etc/passwd`.
+

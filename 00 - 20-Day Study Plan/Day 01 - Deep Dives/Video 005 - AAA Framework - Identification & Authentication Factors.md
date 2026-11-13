@@ -89,3 +89,4 @@ While historically referred to as **AAA** (Authentication, Authorization, and Ac
 2. Which authentication factor does keystroke dynamics or signature analysis fall under?
 3. What is the fundamental difference between Authentication and Authorization?
 4. In enterprise network administration, which protocol encrypts the entire payload and separates authentication from authorization: RADIUS or TACACS+?
+

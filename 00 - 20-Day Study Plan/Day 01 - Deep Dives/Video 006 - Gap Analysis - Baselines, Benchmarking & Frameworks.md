@@ -100,3 +100,4 @@ CompTIA frequently tests your ability to distinguish between these three closely
 2. Which industry framework provides a prioritized list of 18 actionable defensive controls divided into three Implementation Groups (IG1, IG2, IG3)?
 3. How does a Gap Analysis differ fundamentally from a Vulnerability Assessment?
 4. What is the primary output of a completed gap analysis?
+

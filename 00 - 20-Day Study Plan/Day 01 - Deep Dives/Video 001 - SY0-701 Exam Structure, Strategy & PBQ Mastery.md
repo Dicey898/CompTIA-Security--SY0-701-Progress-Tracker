@@ -87,3 +87,4 @@ CompTIA questions are scenario-based and often contain multiple answers that are
 2. Which exam domain carries the highest percentage weighting on the SY0-701 blueprint?
 3. Why does Professor Messer recommend skipping Performance-Based Questions (PBQs) at the start of the test?
 4. How does CompTIA handle unanswered questions versus incorrect answers?
+

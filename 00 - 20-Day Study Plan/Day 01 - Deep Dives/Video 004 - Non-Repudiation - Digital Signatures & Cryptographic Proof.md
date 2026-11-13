@@ -115,3 +115,4 @@ A digital signature alone may face legal challenges: *"My computer was compromis
 2. Why can't a cryptographic hash (like SHA-256) provide non-repudiation by itself?
 3. What is the role of an RFC 3161 Time Stamping Authority (TSA) in non-repudiation?
 4. If an email's digital signature verifies successfully, what three core security guarantees are achieved simultaneously?
+
