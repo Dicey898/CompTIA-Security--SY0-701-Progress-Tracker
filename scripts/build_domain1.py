@@ -540,52 +540,52 @@ def get_domain1_flashcards():
         ),
         (
             "What is an Access Control Vestibule (Mantrap)?",
-            "A double-door interlock enclosure requiring verification between doors to prevent tailgating.",
+            "Double-door interlock that prevents tailgating.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is an anti-ram Bollard?",
-            "A sturdy vertical post anchored into concrete to prevent vehicular ramming attacks.",
+            "Vertical post blocking vehicle ramming attacks.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is an Air Gap in security architecture?",
-            "Complete physical and logical network disconnection from all external networks and the internet.",
+            "Complete physical isolation from all external networks.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is a Faraday Cage or Faraday Bag?",
-            "A conductive shielded enclosure that blocks electromagnetic fields and RF wireless signals.",
+            "Shielded enclosure blocking RF and electromagnetic signals.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is a Privacy Screen (Privacy Filter)?",
-            "A polarized monitor cover that limits viewing angles to block visual shoulder surfing.",
+            "Monitor filter that blocks side-angle shoulder surfing.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is a Cable Lock (Kensington Lock)?",
-            "A metal security cable that physically fastens portable hardware to immovable fixtures.",
+            "Security cable locking hardware to immovable fixtures.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is Two-Person Integrity (Dual Custody)?",
-            "Requiring two authorized personnel to be simultaneously present to perform sensitive actions.",
+            "Requires two authorized people present for critical tasks.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is the difference between Fail-Safe and Fail-Secure electronic door locks?",
-            "<b>Fail-Safe</b> unlocks during power loss to preserve life; <b>Fail-Secure</b> stays locked to preserve security.",
+            "<b>Fail-Safe</b> unlocks on power loss; <b>Fail-Secure</b> stays locked.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is the difference between an Optical Turnstile and a Mechanical Turnstile?",
-            "<b>Optical</b> uses infrared sensors to detect unauthorized passage; <b>Mechanical</b> physically blocks movement via revolving arms.",
+            "<b>Optical</b> detects passage via sensors; <b>Mechanical</b> physically blocks with bars.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is a Clean Desk Policy?",
-            "A requirement that employees secure sensitive physical paperwork and media away from unattended desks.",
+            "Requires locking away sensitive documents when leaving desks.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
@@ -595,27 +595,27 @@ def get_domain1_flashcards():
         ),
         (
             "What is a Clean Agent fire suppression system (e.g., FM-200, Novec 1230)?",
-            "Discharges non-conductive chemical gas to extinguish fire without water or residue, protecting electronics.",
+            "Gas fire suppression safe for electronics without water or residue.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is a Dry-Pipe fire suppression system?",
-            "Keeps pipes unpressurized by water until a sensor triggers, preventing accidental water leakage on servers.",
+            "Pipes stay dry until triggered, preventing accidental server leaks.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is the recommended server room humidity range, and what risks occur outside it?",
-            "40% to 60%; below 40% causes electrostatic discharge (ESD), above 60% causes hardware corrosion.",
+            "40%–60% (prevents ESD static below, corrosion above).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is the recommended server room operating temperature range?",
-            "64°F to 81°F (18°C to 27°C) to prevent thermal server shutdown and excessive cooling costs.",
+            "64°F–81°F (18°C–27°C) to prevent server overheating.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is TEMPEST in physical and electronic security?",
-            "Standards and shielding designed to prevent eavesdropping on electromagnetic emanations from cables and screens.",
+            "Shielding that prevents electromagnetic eavesdropping on cables/monitors.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         # =========================================================================
@@ -628,47 +628,47 @@ def get_domain1_flashcards():
         ),
         (
             "What is a Honeypot?",
-            "A decoy server running real or simulated services to attract, log, and study attackers.",
+            "Decoy system that attracts and logs attacker activity.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "What is the difference between a Low-Interaction and High-Interaction Honeypot?",
-            "<b>Low-Interaction</b> simulates limited ports/services with low risk; <b>High-Interaction</b> runs a real OS to capture complex attacks.",
+            "<b>Low</b> simulates basic services; <b>High</b> runs a full OS.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "What is a Honeynet?",
-            "An entire decoy network of simulated servers and subnets mimicking enterprise infrastructure.",
+            "Decoy network of multiple simulated systems and subnets.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "What is a Honeytoken?",
-            "Decoy data, fake API keys, or dummy credentials that trigger an alert if accessed.",
+            "Fake data or credentials that alert when accessed.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "What is a Honeyfile?",
-            "A decoy document planted on file shares that alerts security when opened.",
+            "Decoy file that alerts security when opened.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "What is a Canary Token?",
-            "A trackable unique resource (e.g., webhook URL, decoy document) that alerts defenders the moment it is accessed.",
+            "Unique trackable resource that alerts instantly on access.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "What is DNS Sinkholing?",
-            "Supplies false IP responses for malicious domains to redirect and sever malware C2 traffic.",
+            "Returns false IPs for malicious domains to redirect traffic.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "What is a Tarpit in active network defense?",
-            "Deliberately delays incoming scan connections byte-by-byte to exhaust attacker tools and stall automated scans.",
+            "Deliberately slows down scanning connections to stall attackers.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "Why do deception technologies produce exceptionally low false positive alert rates?",
-            "Legitimate users and systems have zero operational reason to interact with decoy resources.",
+            "Legitimate users have zero business reason to access decoys.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         # =========================================================================
@@ -681,17 +681,17 @@ def get_domain1_flashcards():
         ),
         (
             "What is a Standard Change in change management?",
-            "A routine, low-risk, pre-approved change with an established procedure (e.g., monthly OS patch).",
+            "Routine, low-risk, pre-approved change (e.g., monthly OS patch).",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is a Normal Change in change management?",
-            "A non-trivial system change requiring formal RFC documentation and CAB review.",
+            "Planned system change requiring formal RFC and CAB approval.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is an Emergency Change in change management?",
-            "An urgent fix for active outages or critical zero-days, evaluated by ECAB with retrospective paperwork.",
+            "Urgent fix for critical incidents, approved via expedited ECAB.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
@@ -701,32 +701,32 @@ def get_domain1_flashcards():
         ),
         (
             "What is a Request for Change (RFC) in change management?",
-            "A formal proposal detailing the purpose, scope, risk analysis, and rollback procedure for a system modification.",
+            "Formal proposal detailing scope, risk, and rollback procedure.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is the primary role of the Change Advisory Board (CAB)?",
-            "A cross-functional body that evaluates, prioritizes, and approves or rejects proposed system changes.",
+            "Cross-functional committee that approves or rejects proposed changes.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is the role of the Emergency Change Advisory Board (ECAB)?",
-            "A smaller, rapid-response subset of the CAB that expedites urgent emergency change approvals.",
+            "Smaller CAB subset that expedites emergency approvals.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "Why must every approved RFC include a Rollback (Backout) Plan?",
-            "Provides tested instructions to quickly restore original baseline operations if a change fails.",
+            "Tested procedure to restore original state if changes fail.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is the 'Point of No Return' (cut-off time) in a change management plan?",
-            "The pre-defined cut-off time when deployment must abort to execute the rollback plan before business hours.",
+            "Cut-off time to abort and rollback before causing downtime.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is a Post-Implementation Review (PIR) in change management?",
-            "A retrospective evaluation to confirm change success, update documentation, and log lessons learned.",
+            "Retrospective review to confirm success and document lessons learned.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         # =========================================================================
@@ -734,47 +734,47 @@ def get_domain1_flashcards():
         # =========================================================================
         (
             "What is the difference between Blue/Green Deployment and Canary Deployment?",
-            "<b>Blue/Green</b> switches 100% of traffic between identical environments; <b>Canary</b> rolls out changes to a small user percentage first.",
+            "<b>Blue/Green</b> switches all traffic instantly; <b>Canary</b> rolls out to a small percentage first.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is Infrastructure as Code (IaC)?",
-            "Managing and provisioning computing infrastructure through declarative, version-controlled code files.",
+            "Provisioning infrastructure using declarative, version-controlled code files.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is Configuration Drift in technical systems?",
-            "Unintended system divergence from an approved baseline caused by ad-hoc manual changes over time.",
+            "Gradual deviation from approved baseline due to manual changes.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is the difference between SAST and DAST in a CI/CD pipeline?",
-            "<b>SAST</b> inspects uncompiled source code internally; <b>DAST</b> evaluates running applications externally.",
+            "<b>SAST</b> scans source code internally; <b>DAST</b> tests running apps externally.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is Software Composition Analysis (SCA) in CI/CD pipelines?",
-            "Scans third-party open-source libraries and dependencies for known CVE vulnerabilities before building code.",
+            "Scans third-party libraries and dependencies for known vulnerabilities.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is Secret Scanning in version control repositories?",
-            "Automatically detects and blocks hardcoded passwords, private keys, or API tokens before they are pushed.",
+            "Scans repositories to block hardcoded keys and credentials.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "Why should developers cryptographically sign Git commits?",
-            "Proves code authorship and non-repudiation, ensuring commits were not altered or spoofed in transit.",
+            "Proves code author identity and guarantees non-repudiation.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is Immutable Infrastructure in cloud operations?",
-            "Deploying fresh, newly configured server instances rather than modifying or patching live running servers.",
+            "Deploying replacement servers rather than modifying live existing ones.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "Why must production data be sanitized or masked before use in development and test environments?",
-            "Protects sensitive customer PII and prevents regulatory compliance violations in lower-security tiers.",
+            "Protects customer PII from exposure in lower-security tiers.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         # 1.4 Cryptography & PKI
