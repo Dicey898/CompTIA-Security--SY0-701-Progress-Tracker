@@ -101,3 +101,4 @@ Sinkhole Appliance: Logs infected host IP, MAC address, and payload for remediat
 1. **Honeypot vs. Honeytoken:** If the question describes an intentionally fake **server or computer**, it is a **Honeypot**. If it describes fake **data, an API key, or a dummy database entry**, it is a **Honeytoken**.
 2. **False Positive Rate:** Deception technologies have an exceptionally **low false positive rate** because legitimate employees and business systems have zero justification for contacting decoy systems or utilizing honeytokens.
 3. **DNS Sinkholing vs. Web Proxy Filtering:** A web proxy blocks HTTP/HTTPS requests at the application layer. A **DNS Sinkhole** acts earlier in the chain at the **name resolution (DNS) level**, preventing any transport-layer connection to malicious domains regardless of application port.
+

@@ -113,3 +113,4 @@ CompTIA SY0-701 emphasizes strict separation between operational tiers:
    - **Canary:** Deploys update to a small subset (percentage) of users first to test real-world behavior before broad rollout.
 2. **Preventing Configuration Drift:** The primary defense against configuration drift is **Infrastructure as Code (IaC)** paired with automated baseline compliance enforcement.
 3. **Data in Testing Environments:** Never allow unmasked, live production PII in development or test sandboxes. Use synthetic or sanitized data.
+

@@ -13,7 +13,7 @@ Welcome to Day 02 of your CompTIA Security+ (SY0-701) study plan! Today focuses 
 - [ ] Read and annotate the core Domain 1 vault notes:
   - [[01 - Domain 1 - General Security Concepts/1.2 - Fundamental Security Concepts & Zero Trust|1.2 Fundamental Security Concepts & Zero Trust]]
   - [[01 - Domain 1 - General Security Concepts/1.3 - Change Management & Security Impact|1.3 Change Management & Security Impact]]
-- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day02_Physical_Security_Deception__Change_Management.tsv` (33 cards).
+- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day02_Physical_Security_Deception__Change_Management.tsv` (47 cards).
 - [ ] Complete the self-check recall challenge at the bottom of this note.
 
 ---
@@ -98,7 +98,7 @@ CompTIA questions evaluate physical controls based on concentric rings of defens
 
 ## 🗃️ Today's Anki Flashcard Deck
 - **File:** `Anki Decks/Daily Decks/Day02_Physical_Security_Deception__Change_Management.tsv`
-- **Card Count:** 33 high-yield cards (single-phrase answers & clean enumeration lists)
+- **Card Count:** 47 high-yield cards (single-phrase answers & clean enumeration lists)
 - **Anki Tag Filter:** `tag:SY0-701::Day02`
 
 ### Key Flashcards to Master:

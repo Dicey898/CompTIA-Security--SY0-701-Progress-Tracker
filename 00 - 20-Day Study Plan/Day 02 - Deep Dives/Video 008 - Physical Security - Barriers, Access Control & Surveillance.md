@@ -126,3 +126,4 @@ Physical security protects personnel, hardware, networks, data, and building inf
 1. **Access Control Vestibule vs. Turnstile:** If an exam question asks what physical control prevents someone from following an authorized employee through a door, the answer is an **Access Control Vestibule (Mantrap)**. A standard door with a badge reader does *not* prevent tailgating.
 2. **Air Gap vs. Firewall:** A firewall is a *logical* control; an **Air Gap** is physical/logical separation where no physical network cable or wireless signal connects the machine to any external network.
 3. **Faraday Bag vs. Privacy Screen:** A Faraday bag stops *electromagnetic/RF signals* (preventing remote wipe). A privacy screen stops *visual shoulder surfing*.
+

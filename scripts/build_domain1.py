@@ -579,13 +579,43 @@ def get_domain1_flashcards():
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
+            "What is the difference between an Optical Turnstile and a Mechanical Turnstile?",
+            "<b>Optical</b> uses infrared sensors to detect unauthorized passage; <b>Mechanical</b> physically blocks movement via revolving arms.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
             "What is a Clean Desk Policy?",
             "A requirement that employees secure sensitive physical paperwork and media away from unattended desks.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
+            "What are the primary data center fire suppression systems evaluated in Security+?",
+            "1. <b>Clean Agent Systems (FM-200 / Novec 1230)</b><br>2. <b>Dry-Pipe Sprinklers</b><br>3. <b>Wet-Pipe Sprinklers</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is a Clean Agent fire suppression system (e.g., FM-200, Novec 1230)?",
+            "Discharges non-conductive chemical gas to extinguish fire without water or residue, protecting electronics.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is a Dry-Pipe fire suppression system?",
+            "Keeps pipes unpressurized by water until a sensor triggers, preventing accidental water leakage on servers.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
             "What is the recommended server room humidity range, and what risks occur outside it?",
             "40% to 60%; below 40% causes electrostatic discharge (ESD), above 60% causes hardware corrosion.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is the recommended server room operating temperature range?",
+            "64°F to 81°F (18°C to 27°C) to prevent thermal server shutdown and excessive cooling costs.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is TEMPEST in physical and electronic security?",
+            "Standards and shielding designed to prevent eavesdropping on electromagnetic emanations from cables and screens.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         # =========================================================================
@@ -599,6 +629,11 @@ def get_domain1_flashcards():
         (
             "What is a Honeypot?",
             "A decoy server running real or simulated services to attract, log, and study attackers.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
+        ),
+        (
+            "What is the difference between a Low-Interaction and High-Interaction Honeypot?",
+            "<b>Low-Interaction</b> simulates limited ports/services with low risk; <b>High-Interaction</b> runs a real OS to capture complex attacks.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
@@ -617,8 +652,18 @@ def get_domain1_flashcards():
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
+            "What is a Canary Token?",
+            "A trackable unique resource (e.g., webhook URL, decoy document) that alerts defenders the moment it is accessed.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
+        ),
+        (
             "What is DNS Sinkholing?",
             "Supplies false IP responses for malicious domains to redirect and sever malware C2 traffic.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
+        ),
+        (
+            "What is a Tarpit in active network defense?",
+            "Deliberately delays incoming scan connections byte-by-byte to exhaust attacker tools and stall automated scans.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
@@ -675,6 +720,11 @@ def get_domain1_flashcards():
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
+            "What is the 'Point of No Return' (cut-off time) in a change management plan?",
+            "The pre-defined cut-off time when deployment must abort to execute the rollback plan before business hours.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
             "What is a Post-Implementation Review (PIR) in change management?",
             "A retrospective evaluation to confirm change success, update documentation, and log lessons learned.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
@@ -700,6 +750,26 @@ def get_domain1_flashcards():
         (
             "What is the difference between SAST and DAST in a CI/CD pipeline?",
             "<b>SAST</b> inspects uncompiled source code internally; <b>DAST</b> evaluates running applications externally.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is Software Composition Analysis (SCA) in CI/CD pipelines?",
+            "Scans third-party open-source libraries and dependencies for known CVE vulnerabilities before building code.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is Secret Scanning in version control repositories?",
+            "Automatically detects and blocks hardcoded passwords, private keys, or API tokens before they are pushed.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "Why should developers cryptographically sign Git commits?",
+            "Proves code authorship and non-repudiation, ensuring commits were not altered or spoofed in transit.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is Immutable Infrastructure in cloud operations?",
+            "Deploying fresh, newly configured server instances rather than modifying or patching live running servers.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (

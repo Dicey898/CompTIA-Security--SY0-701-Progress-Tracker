@@ -106,3 +106,4 @@ The **Change Advisory Board (CAB)** is a cross-functional committee responsible 
 1. **Who Approves Changes?** A technician or system administrator *does not* approve their own change. Formal authorization requires the **CAB**.
 2. **Pre-Approved Changes:** If an exam question asks about a low-risk, repetitive change that does not require a formal CAB meeting each time, the answer is a **Standard Change**.
 3. **Emergency Changes:** Emergency changes bypass the standard scheduling window, but they **never** eliminate accountability; documentation and retrospective reviews are required once resolved.
+
