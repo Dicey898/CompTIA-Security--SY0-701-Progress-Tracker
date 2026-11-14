@@ -8,12 +8,12 @@
 ## 🎯 Day 01 Goals & Overview
 Welcome to Day 01 of your 20-Day CompTIA Security+ (SY0-701) journey! Today establishes the foundational principles that govern all five domains of the examination. You will master how security controls are categorized, how the CIA Triad balances defense, the cryptographic mechanics of non-repudiation, the 4-stage I-AAA access framework, formal gap analysis, and the architectural planes of Zero Trust.
 
-- [ ] Watch today's assigned Professor Messer YouTube modules (Videos #001 through #007).
-- [ ] Review each video's dedicated deep-dive study note in `Day 01 - Deep Dives/`.
-- [ ] Read and annotate the core Domain 1 vault notes:
+- [x] Watch today's assigned Professor Messer YouTube modules (Videos #001 through #007).
+- [x] Review each video's dedicated deep-dive study note in `Day 01 - Deep Dives/`.
+- [x] Read and annotate the core Domain 1 vault notes:
   - [[01 - Domain 1 - General Security Concepts/1.1 - Security Controls & Types|1.1 Security Controls & Types]]
   - [[01 - Domain 1 - General Security Concepts/1.2 - Fundamental Security Concepts & Zero Trust|1.2 Fundamental Security Concepts & Zero Trust]]
-- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day01_Security_Controls_CIA_Triad__Zero_Trust.tsv` (40 cards).
+- [x] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day01_Security_Controls_CIA_Triad__Zero_Trust.tsv` (40 cards).
 - [ ] Complete the self-check recall challenge at the bottom of this note.
 
 ---

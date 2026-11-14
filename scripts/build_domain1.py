@@ -530,40 +530,181 @@ def get_domain1_flashcards():
             "<b>North-South</b> crosses perimeter boundaries; <b>East-West</b> travels laterally between internal workloads via microsegmentation.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 ZeroTrust"
         ),
+        # =========================================================================
+        # 1.2 Physical Security (Enumeration & Individual Breakdowns)
+        # =========================================================================
         (
-            "What physical security control prevents tailgating or piggybacking into a secure facility?",
-            "An <b>Access Control Vestibule</b> (also known as a <b>Mantrap</b>) — a dual-door system where the second door will not open until the first door closes and authentication is verified.",
+            "What are the primary physical perimeter security barriers used to secure a facility?",
+            "1. <b>Fencing</b><br>2. <b>Gates</b><br>3. <b>Bollards</b><br>4. <b>Access Control Vestibules (Mantraps)</b><br>5. <b>Turnstiles</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is an Access Control Vestibule (Mantrap)?",
+            "A double-door interlock enclosure requiring verification between doors to prevent tailgating.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is an anti-ram Bollard?",
+            "A sturdy vertical post anchored into concrete to prevent vehicular ramming attacks.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
             "What is an Air Gap in security architecture?",
-            "A physical and logical separation where a computer or network is completely disconnected from any external networks, including the internet, preventing remote network-based attacks.",
+            "Complete physical and logical network disconnection from all external networks and the internet.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
         ),
         (
-            "What is the difference between a Honeypot and a Honeytoken?",
-            "<b>Honeypot:</b> A decoy system/server configured to attract attackers and observe their attack methods.<br><br><b>Honeytoken:</b> A decoy piece of data (such as a fake database record, API key, or credential) that has no legitimate business purpose; accessing it triggers an immediate alert.",
+            "What is a Faraday Cage or Faraday Bag?",
+            "A conductive shielded enclosure that blocks electromagnetic fields and RF wireless signals.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is a Privacy Screen (Privacy Filter)?",
+            "A polarized monitor cover that limits viewing angles to block visual shoulder surfing.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is a Cable Lock (Kensington Lock)?",
+            "A metal security cable that physically fastens portable hardware to immovable fixtures.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is Two-Person Integrity (Dual Custody)?",
+            "Requiring two authorized personnel to be simultaneously present to perform sensitive actions.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is the difference between Fail-Safe and Fail-Secure electronic door locks?",
+            "<b>Fail-Safe</b> unlocks during power loss to preserve life; <b>Fail-Secure</b> stays locked to preserve security.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is a Clean Desk Policy?",
+            "A requirement that employees secure sensitive physical paperwork and media away from unattended desks.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        (
+            "What is the recommended server room humidity range, and what risks occur outside it?",
+            "40% to 60%; below 40% causes electrostatic discharge (ESD), above 60% causes hardware corrosion.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 PhysicalSecurity"
+        ),
+        # =========================================================================
+        # 1.2 Deception & Disruption Technologies (Enumeration & Individual Breakdowns)
+        # =========================================================================
+        (
+            "What are the four primary deception technologies used in cybersecurity defense?",
+            "1. <b>Honeypot</b><br>2. <b>Honeynet</b><br>3. <b>Honeytoken</b><br>4. <b>Honeyfile</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
+        ),
+        (
+            "What is a Honeypot?",
+            "A decoy server running real or simulated services to attract, log, and study attackers.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
+        ),
+        (
+            "What is a Honeynet?",
+            "An entire decoy network of simulated servers and subnets mimicking enterprise infrastructure.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
+        ),
+        (
+            "What is a Honeytoken?",
+            "Decoy data, fake API keys, or dummy credentials that trigger an alert if accessed.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
+        ),
+        (
+            "What is a Honeyfile?",
+            "A decoy document planted on file shares that alerts security when opened.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
         (
             "What is DNS Sinkholing?",
-            "A technique that supplies a false IP address for known malicious domain names (e.g., malware command-and-control servers), redirecting traffic away from attackers to a controlled destination for logging and analysis.",
+            "Supplies false IP responses for malicious domains to redirect and sever malware C2 traffic.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
         ),
-        # 1.3 Change Management
+        (
+            "Why do deception technologies produce exceptionally low false positive alert rates?",
+            "Legitimate users and systems have zero operational reason to interact with decoy resources.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.2 Deception"
+        ),
+        # =========================================================================
+        # 1.3 Change Management (Enumeration & Individual Breakdowns)
+        # =========================================================================
+        (
+            "What are the three recognized types of changes in enterprise Change Management?",
+            "1. <b>Standard Change</b><br>2. <b>Normal Change</b><br>3. <b>Emergency Change</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is a Standard Change in change management?",
+            "A routine, low-risk, pre-approved change with an established procedure (e.g., monthly OS patch).",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is a Normal Change in change management?",
+            "A non-trivial system change requiring formal RFC documentation and CAB review.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is an Emergency Change in change management?",
+            "An urgent fix for active outages or critical zero-days, evaluated by ECAB with retrospective paperwork.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What are five core components required in a formal Request for Change (RFC)?",
+            "1. <b>Purpose & Justification</b><br>2. <b>Scope & Systems Impacted</b><br>3. <b>Risk & Impact Assessment</b><br>4. <b>Rollback (Backout) Plan</b><br>5. <b>Testing Results</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
         (
             "What is a Request for Change (RFC) in change management?",
-            "A formal proposal detailing the purpose, scope, impact analysis, risk assessment, schedule, and rollback plan for a planned system or network modification.",
+            "A formal proposal detailing the purpose, scope, risk analysis, and rollback procedure for a system modification.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "What is the primary role of the Change Advisory Board (CAB)?",
-            "A cross-functional body that reviews, evaluates, prioritizes, and approves or rejects proposed changes to enterprise systems, minimizing disruption and risk.",
+            "A cross-functional body that evaluates, prioritizes, and approves or rejects proposed system changes.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is the role of the Emergency Change Advisory Board (ECAB)?",
+            "A smaller, rapid-response subset of the CAB that expedites urgent emergency change approvals.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         (
             "Why must every approved RFC include a Rollback (Backout) Plan?",
-            "To provide a tested, step-by-step procedure to quickly restore systems to their original stable state if the change fails or causes unexpected outages.",
+            "Provides tested instructions to quickly restore original baseline operations if a change fails.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is a Post-Implementation Review (PIR) in change management?",
+            "A retrospective evaluation to confirm change success, update documentation, and log lessons learned.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        # =========================================================================
+        # 1.3 Technical Change Management
+        # =========================================================================
+        (
+            "What is the difference between Blue/Green Deployment and Canary Deployment?",
+            "<b>Blue/Green</b> switches 100% of traffic between identical environments; <b>Canary</b> rolls out changes to a small user percentage first.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is Infrastructure as Code (IaC)?",
+            "Managing and provisioning computing infrastructure through declarative, version-controlled code files.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is Configuration Drift in technical systems?",
+            "Unintended system divergence from an approved baseline caused by ad-hoc manual changes over time.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "What is the difference between SAST and DAST in a CI/CD pipeline?",
+            "<b>SAST</b> inspects uncompiled source code internally; <b>DAST</b> evaluates running applications externally.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
+        ),
+        (
+            "Why must production data be sanitized or masked before use in development and test environments?",
+            "Protects sensitive customer PII and prevents regulatory compliance violations in lower-security tiers.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.3 ChangeManagement"
         ),
         # 1.4 Cryptography & PKI

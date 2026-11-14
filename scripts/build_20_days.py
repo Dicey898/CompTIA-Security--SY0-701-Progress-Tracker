@@ -86,7 +86,11 @@ def get_20_day_mapping():
         "video_indices": [8, 9, 10, 11],
         "vault_notes": [
             "01 - Domain 1 - General Security Concepts/1.2 - Fundamental Security Concepts & Zero Trust.md",
-            "01 - Domain 1 - General Security Concepts/1.3 - Change Management & Security Impact.md"
+            "01 - Domain 1 - General Security Concepts/1.3 - Change Management & Security Impact.md",
+            "00 - 20-Day Study Plan/Day 02 - Deep Dives/Video 008 - Physical Security - Barriers, Access Control & Surveillance.md",
+            "00 - 20-Day Study Plan/Day 02 - Deep Dives/Video 009 - Deception and Disruption - Honeypots, Honeytokens & Sinkholes.md",
+            "00 - 20-Day Study Plan/Day 02 - Deep Dives/Video 010 - Change Management - RFCs, CAB & Impact Analysis.md",
+            "00 - 20-Day Study Plan/Day 02 - Deep Dives/Video 011 - Technical Change Management - Version Control, CI-CD & Backout Plans.md"
         ],
         "cards": [c for c in d1 if any(k in c[2] for k in ["PhysicalSecurity", "Deception", "1.3"])]
     }
@@ -435,10 +439,10 @@ Refer directly to the comprehensive study notes in your vault:
 2. *Did you encounter any acronyms or ports today that need drilling? Check [[06 - Reference and Cheat Sheets/CompTIA Security+ SY0-701 Acronym Master List|Acronym Master List]].*
 3. *Have you completed your Anki reviews for today?*
 """
-        if day_int == 1 and os.path.exists(note_path):
+        if os.path.exists(note_path):
             with open(note_path, "r", encoding="utf-8") as existing_f:
-                if "Day 01 - Deep Dives" in existing_f.read():
-                    pass  # Keep the rich custom hub note
+                if "Deep Dives" in existing_f.read():
+                    pass  # Keep the rich custom hub notes (Day 01, Day 02, etc.)
                 else:
                     with open(note_path, "w", encoding="utf-8") as nf:
                         nf.write(note_content)
