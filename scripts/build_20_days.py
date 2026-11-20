@@ -454,6 +454,14 @@ Refer directly to the comprehensive study notes in your vault:
 
     # Generate 00 - 20-Day Master Schedule.md
     schedule_md_path = os.path.join(study_plan_dir, "00 - 20-Day Master Schedule.md")
+    completed_days = set()
+    if os.path.exists(schedule_md_path):
+        with open(schedule_md_path, "r", encoding="utf-8") as sf_exist:
+            for line in sf_exist:
+                m = re.search(r"\|\s*\[([xX])\]\s*\|\s*\[\[(Day \d+)", line)
+                if m:
+                    completed_days.add(m.group(2))
+
     rows = []
     idx_to_day = {}
     for day_key in day_keys:
@@ -470,8 +478,9 @@ Refer directly to the comprehensive study notes in your vault:
         for vi in v_indices:
             idx_to_day[vi] = day_key
             
+        status_box = "[x]" if day_key in completed_days else "[ ]"
         rows.append(
-            f"| [ ] | [[{day_key} - {safe_note_title}|{day_key}]] | **{info['title']}** | {len(v_indices)} vids | [▶️ Watch Videos]({first_url}) | `{len(info['cards'])} cards` | [TSV Deck](file:///d:/Vaults/CompTIA%20Security%2B%20SY0-701/Anki%20Decks/Daily%20Decks/{tsv_name}) |"
+            f"| {status_box} | [[{day_key} - {safe_note_title}|{day_key}]] | **{info['title']}** | {len(v_indices)} vids | [▶️ Watch Videos]({first_url}) | `{len(info['cards'])} cards` | [TSV Deck](file:///d:/Vaults/CompTIA%20Security%2B%20SY0-701/Anki%20Decks/Daily%20Decks/{tsv_name}) |"
         )
         
     table_content = "\n".join(rows)
@@ -512,6 +521,14 @@ This 20-day curriculum combines short, related syllabus topics into **balanced, 
 
     # Update 121-Video Checklist with Day 01 .. Day 20 mappings
     checklist_path = os.path.join(study_plan_dir, "Professor Messer SY0-701 Complete 121-Video Checklist.md")
+    completed_vids = set()
+    if os.path.exists(checklist_path):
+        with open(checklist_path, "r", encoding="utf-8") as cf_exist:
+            for line in cf_exist:
+                m = re.search(r"-\s*\[([xX])\]\s*\*\*#(\d+)\*\*", line)
+                if m:
+                    completed_vids.add(int(m.group(2)))
+
     cl_lines = [
         "# Professor Messer CompTIA Security+ (SY0-701) Complete 121-Video Checklist",
         "",
@@ -549,7 +566,8 @@ This 20-day curriculum combines short, related syllabus topics into **balanced, 
             current_sec = sec
             cl_lines.append(f"## 📺 {current_sec}\n")
             
-        cl_lines.append(f"- [ ] **#{idx:03d}** – [{title}]({v_url}) `[{day_k}]`")
+        box = "[x]" if idx in completed_vids else "[ ]"
+        cl_lines.append(f"- {box} **#{idx:03d}** – [{title}]({v_url}) `[{day_k}]`")
         
     with open(checklist_path, "w", encoding="utf-8") as cf:
         cf.write("\n".join(cl_lines) + "\n")

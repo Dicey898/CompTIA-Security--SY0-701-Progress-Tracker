@@ -14,7 +14,7 @@ Welcome to Day 01 of your 20-Day CompTIA Security+ (SY0-701) journey! Today esta
   - [[01 - Domain 1 - General Security Concepts/1.1 - Security Controls & Types|1.1 Security Controls & Types]]
   - [[01 - Domain 1 - General Security Concepts/1.2 - Fundamental Security Concepts & Zero Trust|1.2 Fundamental Security Concepts & Zero Trust]]
 - [x] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day01_Security_Controls_CIA_Triad__Zero_Trust.tsv` (40 cards).
-- [ ] Complete the self-check recall challenge at the bottom of this note.
+- [x] Complete the self-check recall challenge at the bottom of this note.
 
 ---
 

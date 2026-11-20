@@ -11,19 +11,19 @@ Every single video below includes its **direct YouTube URL** (with playlist cont
 
 ## 📺 Section 0: Introduction
 
-- [ ] **#001** – [How to Pass Your SY0-701 Security+ Exam in 2026](https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=1) `[Day 01]`
+- [x] **#001** – [How to Pass Your SY0-701 Security+ Exam in 2026](https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=1) `[Day 01]`
 ## 📺 Section 1: General Security Concepts (Domain 1)
 
-- [ ] **#002** – [Security Controls - CompTIA Security+ SY0-701 - 1.1](https://www.youtube.com/watch?v=STM3EUvL7wg&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=2) `[Day 01]`
-- [ ] **#003** – [The CIA Triad - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=SBcDGb9l6yo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=3) `[Day 01]`
-- [ ] **#004** – [Non-repudiation - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=XxnCxPEllMg&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=4) `[Day 01]`
-- [ ] **#005** – [Authentication, Authorization, and Accounting - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=AhaZtj5P2a8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=5) `[Day 01]`
-- [ ] **#006** – [Gap Analysis - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=cuTVyyS5C7M&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=6) `[Day 01]`
-- [ ] **#007** – [Zero Trust - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=zC_Pndpg8-c&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=7) `[Day 01]`
-- [ ] **#008** – [Physical Security - CompTIA SY0-701 Security+ - 1.2](https://www.youtube.com/watch?v=YtT8q2mUM9c&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=8) `[Day 02]`
-- [ ] **#009** – [Deception and Disruption - CompTIA Security+SY0-701 - 1.2](https://www.youtube.com/watch?v=X_qfMVty4ts&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=9) `[Day 02]`
-- [ ] **#010** – [Change Management - CompTIA Security+ SY0-701 - 1.3](https://www.youtube.com/watch?v=48wRbMdHFVI&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=10) `[Day 02]`
-- [ ] **#011** – [Technical Change Management - CompTIA Security+ SY0-701 - 1.3](https://www.youtube.com/watch?v=H9TYNjcpl-0&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=11) `[Day 02]`
+- [x] **#002** – [Security Controls - CompTIA Security+ SY0-701 - 1.1](https://www.youtube.com/watch?v=STM3EUvL7wg&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=2) `[Day 01]`
+- [x] **#003** – [The CIA Triad - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=SBcDGb9l6yo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=3) `[Day 01]`
+- [x] **#004** – [Non-repudiation - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=XxnCxPEllMg&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=4) `[Day 01]`
+- [x] **#005** – [Authentication, Authorization, and Accounting - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=AhaZtj5P2a8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=5) `[Day 01]`
+- [x] **#006** – [Gap Analysis - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=cuTVyyS5C7M&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=6) `[Day 01]`
+- [x] **#007** – [Zero Trust - CompTIA Security+ SY0-701 - 1.2](https://www.youtube.com/watch?v=zC_Pndpg8-c&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=7) `[Day 01]`
+- [x] **#008** – [Physical Security - CompTIA SY0-701 Security+ - 1.2](https://www.youtube.com/watch?v=YtT8q2mUM9c&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=8) `[Day 02]`
+- [x] **#009** – [Deception and Disruption - CompTIA Security+SY0-701 - 1.2](https://www.youtube.com/watch?v=X_qfMVty4ts&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=9) `[Day 02]`
+- [x] **#010** – [Change Management - CompTIA Security+ SY0-701 - 1.3](https://www.youtube.com/watch?v=48wRbMdHFVI&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=10) `[Day 02]`
+- [x] **#011** – [Technical Change Management - CompTIA Security+ SY0-701 - 1.3](https://www.youtube.com/watch?v=H9TYNjcpl-0&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=11) `[Day 02]`
 - [ ] **#012** – [Public Key Infrastructure - CompTIA Security+ Sy0-701 - 1.4](https://www.youtube.com/watch?v=xHAMEF7-inQ&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=12) `[Day 03]`
 - [ ] **#013** – [Encrypting Data - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=jpsc4c7lntw&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=13) `[Day 03]`
 - [ ] **#014** – [Key Exchange - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=U6BWn81P5Ec&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=14) `[Day 03]`

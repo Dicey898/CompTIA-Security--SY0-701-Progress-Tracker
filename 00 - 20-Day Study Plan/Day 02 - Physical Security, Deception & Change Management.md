@@ -8,13 +8,13 @@
 ## 🎯 Day 02 Goals & Overview
 Welcome to Day 02 of your CompTIA Security+ (SY0-701) study plan! Today focuses on the physical and operational boundaries of enterprise security. You will master the multi-layered defense-in-depth model for physical facilities, active deception mechanisms that divert and trap attackers, and both procedural and technical change management pipelines that safeguard systems against unauthorized modifications and outages.
 
-- [ ] Watch today's assigned Professor Messer YouTube modules (Videos #008 through #011).
-- [ ] Review each video's dedicated deep-dive study note in `Day 02 - Deep Dives/`.
-- [ ] Read and annotate the core Domain 1 vault notes:
+- [x] Watch today's assigned Professor Messer YouTube modules (Videos #008 through #011).
+- [x] Review each video's dedicated deep-dive study note in `Day 02 - Deep Dives/`.
+- [x] Read and annotate the core Domain 1 vault notes:
   - [[01 - Domain 1 - General Security Concepts/1.2 - Fundamental Security Concepts & Zero Trust|1.2 Fundamental Security Concepts & Zero Trust]]
   - [[01 - Domain 1 - General Security Concepts/1.3 - Change Management & Security Impact|1.3 Change Management & Security Impact]]
-- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day02_Physical_Security_Deception__Change_Management.tsv` (47 cards).
-- [ ] Complete the self-check recall challenge at the bottom of this note.
+- [x] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day02_Physical_Security_Deception__Change_Management.tsv` (47 cards).
+- [x] Complete the self-check recall challenge at the bottom of this note.
 
 ---
 
