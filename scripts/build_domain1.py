@@ -233,7 +233,32 @@ Assessing risks associated with the proposed change:
 
     notes["01 - Domain 1 - General Security Concepts/1.4 - Cryptography, PKI & Encryption Solutions.md"] = """# 1.4 Cryptography, PKI & Encryption Solutions
 
+## 🎯 Objective Overview
+Domain 1 Objective 1.4 covers the foundational cryptographic principles, algorithms, data protection mechanics, and Public Key Infrastructure (PKI) tested on the CompTIA Security+ SY0-701 exam.
+
+---
+
 ## 1. Symmetric vs. Asymmetric Encryption
+
+```
+                    ┌───────────────────────────────┐
+                    │     CRYPTOGRAPHIC CIPHERS     │
+                    └───────────────┬───────────────┘
+                     ┌──────────────┴──────────────┐
+                     ▼                             ▼
+       ┌───────────────────────────┐ ┌───────────────────────────┐
+       │   SYMMETRIC ENCRYPTION    │ │   ASYMMETRIC ENCRYPTION   │
+       │    (Single Shared Key)    │ │    (Public/Private Pair)  │
+       ├───────────────────────────┤ ├───────────────────────────┤
+       │ • 1 Key encrypts &        │ │ • Public Key encrypts /   │
+       │   decrypts                │ │   verifies signatures     │
+       │ • Extremely fast          │ │ • Private Key decrypts /  │
+       │ • Low CPU overhead        │ │   creates signatures      │
+       │ • Ideal for bulk data     │ │ • Computationally slow    │
+       │ • Problem: Key exchange   │ │ • Solves key distribution │
+       │ • No non-repudiation      │ │ • Provides non-repudiation│
+       └───────────────────────────┘ └───────────────────────────┘
+```
 
 | Feature | Symmetric Encryption | Asymmetric Encryption |
 | :--- | :--- | :--- |
@@ -242,63 +267,123 @@ Assessing risks associated with the proposed change:
 | **Primary Use Cases** | Bulk data encryption (data at rest, full disk, file encryption, TLS session traffic). | Key exchange, digital signatures, identity verification. |
 | **Common Algorithms** | **AES** (128/192/256-bit), **3DES**, **Blowfish**, **Twofish**, **ChaCha20**. | **RSA** (2048-4096 bit), **ECC** (Elliptic Curve Cryptography), **Diffie-Hellman (DH)**. |
 
----
+### Block Ciphers vs. Stream Ciphers
+- **Block Ciphers:** Encrypt data in fixed-size chunks (e.g., AES uses 128-bit blocks).
+- **Stream Ciphers:** Encrypt data bit-by-bit or byte-by-byte in real time (e.g., ChaCha20, legacy RC4).
 
-## 2. Cryptographic Hashing
-- **Purpose:** Mathematical one-way function that produces a fixed-length string (digest) from input data of any size. Guarantees **Integrity**.
-- **Key Characteristics:** Fixed digest size, deterministic, irreversible, collision-resistant, avalanche effect (small input change causes dramatic digest change).
-- **Algorithms:**
-  - **MD5:** 128-bit digest. *Deprecated* due to collision vulnerabilities.
-  - **SHA-1:** 160-bit digest. *Deprecated* for digital signatures.
-  - **SHA-2:** Family including SHA-256 (256-bit) and SHA-512 (512-bit). Widely used standard.
-  - **SHA-3:** Modern keccak-based sponge construction alternative to SHA-2.
-  - **HMAC (Hash-based Message Authentication Code):** Combines a cryptographic hash function with a secret key. Provides both **Integrity** and **Data Origin Authentication**.
+### Block Cipher Modes:
+- **ECB (Electronic Codebook):** Insecure. Encrypts identical plaintext blocks into identical ciphertext blocks, preserving visual/structural patterns.
+- **CBC (Cipher Block Chaining):** XORs plaintext blocks with previous ciphertext blocks using an IV.
+- **CTR (Counter):** Turns block cipher into stream cipher using incremental counter values.
+- **GCM (Galois/Counter Mode):** Gold standard. Delivers **Authenticated Encryption with Associated Data (AEAD)** with high-speed parallel processing.
 
 ---
 
-## 3. Public Key Infrastructure (PKI)
-PKI is the comprehensive system of hardware, software, policies, and procedures needed to create, manage, distribute, use, store, and revoke digital certificates.
+## 2. States of Digital Data & Cryptographic Protections
+
+1. **Data at Rest:** Inactive data in storage.
+   - *Protections:* Full Disk Encryption (FDE / BitLocker), Self-Encrypting Drives (SED), Database Transparent Data Encryption (TDE).
+2. **Data in Transit (in Motion):** Data traversing networks.
+   - *Protections:* TLS 1.3, IPsec (ESP), SSH, HTTPS, MACsec.
+3. **Data in Use (in Processing):** Data loaded into system RAM and CPU registers.
+   - *Protections:* Hardware secure enclaves (Intel SGX, AMD SEV) and **Homomorphic Encryption** (computations directly on encrypted ciphertext without decrypting).
+
+---
+
+## 3. Key Exchange & Perfect Forward Secrecy (PFS)
+
+- **The Key Exchange Problem:** Safely agreeing on a symmetric session key over an insecure network.
+- **Diffie-Hellman (DH):** Mathematical key agreement protocol based on discrete logarithms.
+- **Ephemeral Diffie-Hellman (DHE / ECDHE):** Generates temporary, single-session keys discarded immediately after use.
+- **Perfect Forward Secrecy (PFS):** Architectural property ensuring that compromising a server's long-term private key in the future cannot decrypt recorded historical session traffic. Mandated by TLS 1.3.
+
+---
+
+## 4. Hardware Security Processors & Key Stretching
+
+### TPM vs. HSM:
+- **TPM (Trusted Platform Module):** Motherboard microchip anchoring endpoint hardware roots of trust, Secure Boot (PCR measurement hashes), and BitLocker keys.
+- **HSM (Hardware Security Module):** Dedicated enterprise appliance for high-throughput CA root key storage, tamper-evident self-zeroing memory, and payment processing.
+
+### Key Stretching & Passwords:
+- **Cryptographic Salt:** Random per-user value preventing rainbow tables.
+- **Cryptographic Pepper:** Secret constant stored separately from database.
+- **Algorithms:** **Argon2** (memory-hard gold standard), **bcrypt** (Blowfish-based), **scrypt** (memory-intensive), **PBKDF2** (iterative HMAC).
+
+### Post-Quantum Cryptography (PQC):
+- **Shor's Algorithm:** Quantum threat that solves prime factoring and discrete logs, completely breaking RSA, DH, and ECC.
+- **Grover's Algorithm:** Halves effective symmetric/hash key strength (mitigated by AES-256 and SHA-384/512).
+- **NIST Standards:** Lattice-based cryptography including ML-KEM (Kyber) and ML-DSA (Dilithium).
+
+---
+
+## 5. Obfuscation Techniques
+
+- **Steganography:** Concealing secret data inside cover media (images/audio) using Least Significant Bit (LSB) embedding.
+- **Tokenization:** Replacing sensitive data (credit card PAN) with non-sensitive surrogate tokens mapped via a secure Token Vault, reducing PCI-DSS scope.
+- **Data Masking:** Hiding sensitive digits (e.g., `****-1234`). Static masking permanently alters copied databases for testing; Dynamic masking alters displays at runtime based on user roles.
+
+---
+
+## 6. Cryptographic Hashing & Digital Signatures
+
+- **Hash Properties:** One-way, deterministic, fixed length, collision-resistant, avalanche effect.
+- **Algorithms:** SHA-2 (SHA-256/512), SHA-3 (Keccak). Deprecated: MD5, SHA-1.
+- **HMAC:** Keyed hash providing **Integrity and Authenticity**, but not non-repudiation.
+- **Digital Signatures:** Sender hashes message and encrypts the hash with their **Private Key**; recipient decrypts with sender's **Public Key** and compares hashes. Proves **Integrity**, **Authentication**, and **Non-Repudiation**.
+
+---
+
+## 7. Blockchain & Distributed Ledger Technology (DLT)
+
+- **Distributed Ledger:** Replicated, decentralized peer-to-peer transaction record.
+- **Immutability:** Each block stores the cryptographic hash of the previous block; tampering with historical blocks breaks the hash chain.
+- **Consensus:** Proof of Work (PoW) computational hashing vs. Proof of Stake (PoS) token staking.
+- **Smart Contracts:** Self-executing code stored on the blockchain executing automatically on preset conditions.
+- **Cybersecurity Uses:** Supply chain provenance, Software Bill of Materials (SBOM) integrity, and immutable audit logging.
+
+---
+
+## 8. Public Key Infrastructure (PKI)
 
 ```
-       [ Certificate Authority (CA) ]
-                  │
-      Issues & Signs Certificates
-                  │
-                  ▼
-     [ Registration Authority (RA) ] ◄── Validates identity of requester
-                  │
-                  ▼
-         [ Subject / User ]
+       [ Root CA (Offline) ] ──► [ Intermediate CA (Online) ] ──► [ End-Entity Cert ]
 ```
 
-### Key PKI Components:
-- **Certificate Authority (CA):** The trusted third party that issues, signs, and manages digital certificates.
-- **Registration Authority (RA):** Verifies the identity of certificate applicants before requesting the CA to issue the certificate.
-- **Certificate Revocation List (CRL):** A periodically published list of revoked, untrusted certificates.
-  - *Drawback:* May have latency between revocation and publication.
-- **OCSP (Online Certificate Status Protocol):** A real-time protocol querying the CA to check certificate revocation status.
-  - *OCSP Stapling:* The web server queries the OCSP responder directly at regular intervals and "staples" the time-stamped CA response to the SSL/TLS handshake. Reduces CA server load and protects client privacy.
+- **Certificate Authority (CA):** Issues, signs, and revokes digital certificates.
+- **Registration Authority (RA):** Verifies identity of applicants before CA issues certificate.
+- **Certificate Signing Request (CSR):** Submission containing applicant's public key and identity proofs.
+- **Revocation Checks:**
+  - **CRL:** Periodic static list of revoked serials (latency gap).
+  - **OCSP:** Real-time query to CA responder (privacy and load bottleneck).
+  - **OCSP Stapling:** Web server caches signed CA response and staples it to TLS handshake, solving latency and privacy issues.
 
 ---
 
-## 4. Digital Certificates (X.509)
-### Common Certificate Formats:
-- **PEM (.pem, .crt, .cer):** Base64 ASCII text format. Starts with `-----BEGIN CERTIFICATE-----`. Very common on Linux/Apache.
-- **DER (.der):** Binary format for certificates. Common in Java environments.
-- **PKCS#12 (.pfx, .p12):** Password-protected binary format that holds **both the public certificate and the private key**. Used for server migrations and backups.
-- **PKCS#7 (.p7b):** Cryptographic message syntax; contains public certificates and chain, but **never includes the private key**.
+## 9. Digital Certificates (X.509)
 
-### Certificate Types:
-- **Wildcard Certificate (`*.domain.com`):** Secures the base domain and all first-level subdomains.
-- **Subject Alternative Name (SAN):** Allows a single certificate to secure multiple distinct domain names (e.g., `company.com`, `company.org`, `mail.company.com`).
-- **Self-Signed Certificate:** Signed by the same entity it certifies; lacks trusted root authority validation (suitable for internal dev/testing).
+### Common Formats:
+- **PEM (.pem, .crt, .cer):** Base64 ASCII text beginning with `-----BEGIN CERTIFICATE-----`.
+- **DER (.der):** Binary certificate format common in Java.
+- **PKCS#12 (.pfx, .p12):** Password-protected binary holding **both public certificate and private key** (used for server migrations).
+- **PKCS#7 (.p7b):** Cryptographic message syntax holding certificate chain, **never includes private key**.
+
+### Certificate Types & Validation:
+- **Wildcard (`*.domain.com`):** Secures domain and immediate subdomains.
+- **Subject Alternative Name (SAN):** Secures multiple distinct FQDNs and IP addresses.
+- **Validation Tiers:** Domain Validation (DV), Organization Validation (OV), Extended Validation (EV).
 
 ---
 
-## 5. Key Exchange & Perfect Forward Secrecy (PFS)
-- **Diffie-Hellman (DH):** An asymmetric algorithm allowing two parties to securely establish a shared secret key over an insecure channel.
-- **Ephemeral Keys (DHE / ECDHE):** Keys generated for each session and discarded immediately after.
-- **Perfect Forward Secrecy (PFS):** A cryptographic property ensuring that the compromise of a long-term private key will **not** compromise past session communications.
+## 🔗 Day 03 In-Depth Video Guides
+- [[00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 012 - Public Key Infrastructure - CA, RA, CRL & OCSP Stapling|Video 012: PKI Architecture & OCSP Stapling]]
+- [[00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 013 - Encrypting Data - Symmetric vs Asymmetric Ciphers & Data States|Video 013: Encrypting Data & Cipher Modes]]
+- [[00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 014 - Key Exchange - Diffie-Hellman, ECDHE & Perfect Forward Secrecy|Video 014: Key Exchange & PFS]]
+- [[00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 015 - Encryption Technologies - TPM, HSM, Key Stretching & Post-Quantum|Video 015: TPM, HSM, Key Stretching & PQC]]
+- [[00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 016 - Obfuscation - Steganography, Tokenization & Data Masking|Video 016: Obfuscation & Tokenization]]
+- [[00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 017 - Hashing and Digital Signatures - SHA-2, SHA-3, HMAC & Non-Repudiation|Video 017: Hashing, HMAC & Digital Signatures]]
+- [[00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 018 - Blockchain Technology - Distributed Ledgers, Immutability & Smart Contracts|Video 018: Blockchain & Smart Contracts]]
+- [[00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 019 - Certificates - X.509, Formats, Wildcards & SAN Types|Video 019: Digital Certificates & Formats]]
 """
 
     return notes
@@ -779,84 +864,348 @@ def get_domain1_flashcards():
         ),
         # 1.4 Cryptography & PKI
         (
-            "Compare Symmetric and Asymmetric encryption regarding speed, key management, and use cases.",
-            "<b>Symmetric:</b> Uses 1 shared secret key. Extremely fast. Best for bulk data encryption (data at rest, TLS payload). Examples: AES, ChaCha20.<br><br><b>Asymmetric:</b> Uses a public/private key pair. Computationally slower. Solves key exchange problem and provides digital signatures. Examples: RSA, ECC.",
+            "What are the three fundamental states of digital data in security architecture?",
+            "1. <b>Data at Rest</b><br>2. <b>Data in Transit (in Motion)</b><br>3. <b>Data in Use (in Processing)</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In data security, what is Data at Rest?",
+            "Static data stored on physical media (e.g., SSDs, hard drives, databases, backups).",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In data security, what is Data in Transit (in Motion)?",
+            "Data actively traversing internal or untrusted networks (e.g., TLS, IPsec, SSH).",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In data security, what is Data in Use (in Processing)?",
+            "Data loaded unencrypted into volatile RAM, CPU registers, or cache during active execution.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Homomorphic Encryption?",
+            "Enables mathematical computations to be executed directly on encrypted ciphertext without decrypting it first.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What are the primary operational differences between Symmetric and Asymmetric encryption?",
+            "1. <b>Key Count</b><br>2. <b>Processing Speed</b><br>3. <b>Key Distribution</b><br>4. <b>Primary Use Cases</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Symmetric Encryption?",
+            "Uses a single shared secret key for both encryption and decryption; extremely fast for bulk data.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Asymmetric Encryption (Public Key Cryptography)?",
+            "Uses mathematically paired public and private keys for secure key exchange and digital signatures.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
             "What is the Advanced Encryption Standard (AES) and what key sizes does it support?",
-            "A symmetric block cipher with a 128-bit block size that supports key lengths of <b>128, 192, and 256 bits</b>. It is the gold standard for symmetric encryption.",
+            "The global standard symmetric 128-bit block cipher supporting <b>128, 192, and 256-bit</b> keys.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
             "Why is Elliptic Curve Cryptography (ECC) preferred over RSA on mobile and IoT devices?",
-            "ECC provides equivalent cryptographic security to RSA with <b>significantly smaller key sizes</b> (e.g., 256-bit ECC ≈ 3072-bit RSA), consuming vastly less processing power, memory, and battery.",
+            "Delivers equivalent cryptographic strength to RSA with vastly smaller keys, conserving CPU and battery.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
-            "How does a Digital Signature work to provide both Integrity and Non-Repudiation?",
-            "1. Sender hashes the message.<br>2. Sender encrypts the hash with their <b>Private Key</b> (this is the signature).<br>3. Recipient decrypts the hash using the sender's <b>Public Key</b>.<br>4. Recipient hashes the received message and compares the two hashes. If they match: <b>Integrity verified</b> and <b>Non-Repudiation established</b>.",
+            "What is the difference between a Block Cipher and a Stream Cipher?",
+            "<b>Block ciphers</b> encrypt fixed-size chunks (e.g., 128-bit blocks); <b>Stream ciphers</b> encrypt continuous bit-by-bit.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
-            "What is the difference between CRL and OCSP for certificate revocation checks?",
-            "<b>CRL (Certificate Revocation List):</b> A static list downloaded periodically from the CA; can become outdated between updates.<br><br><b>OCSP (Online Certificate Status Protocol):</b> An interactive real-time query directly checking the revocation status of an individual certificate.",
-            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+            "What is ChaCha20 in modern cryptography?",
+            "A high-speed, modern symmetric stream cipher widely used in TLS 1.3, WireGuard, and mobile devices.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
-            "What problem does OCSP Stapling solve?",
-            "Instead of every browser querying the CA directly (causing CA bottlenecks and revealing client browsing history), the <b>web server periodically queries the OCSP responder and 'staples' the signed status response</b> directly into the TLS handshake.",
-            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+            "Why is Electronic Codebook (ECB) cipher mode prohibited in secure communications?",
+            "Encrypts identical plaintext blocks into identical ciphertext blocks, preserving visible patterns.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
-            "Which X.509 certificate file format contains both the public certificate and the private key in a password-protected bundle?",
-            "<b>PKCS#12 (.pfx or .p12)</b>.",
-            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+            "What makes Galois/Counter Mode (GCM) the preferred modern symmetric block cipher mode?",
+            "Provides <b>Authenticated Encryption with Associated Data (AEAD)</b>, delivering confidentiality and integrity at high speed.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Cipher Block Chaining (CBC) mode?",
+            "XORs each plaintext block with the preceding ciphertext block using an Initialization Vector (IV).",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Diffie-Hellman (DH) Key Agreement?",
+            "An asymmetric protocol allowing two parties to securely generate a shared secret key over an insecure channel.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is the difference between Static Diffie-Hellman and Ephemeral Diffie-Hellman (DHE / ECDHE)?",
+            "<b>Static DH</b> reuses long-term keys; <b>Ephemeral DH</b> generates disposable temporary keys per session.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
             "What is Perfect Forward Secrecy (PFS)?",
-            "A feature of key agreement protocols (using ephemeral Diffie-Hellman like DHE or ECDHE) ensuring that if a server's long-term private key is compromised in the future, past session conversations <b>cannot be decrypted</b>.",
-            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
-        ),
-        # Domain 1 Extra High-Yield Cards
-        (
-            "What is the vulnerability associated with Electronic Codebook (ECB) cipher mode?",
-            "ECB encrypts identical plaintext blocks into <b>identical ciphertext blocks</b>, preserving patterns and revealing structural information (the infamous 'ECB Penguin'). CBC or GCM should be used instead.",
+            "Ensures past session traffic cannot be decrypted even if the server's long-term private key is compromised later.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
-            "What makes Galois/Counter Mode (GCM) the preferred modern symmetric block cipher mode in TLS?",
-            "GCM provides <b>Authenticated Encryption with Associated Data (AEAD)</b>: it delivers both high-speed encryption (confidentiality) and cryptographic integrity/authentication in a single pass without performance bottlenecks.",
+            "What is the difference between In-Band and Out-of-Band key exchange?",
+            "<b>In-Band</b> exchanges keys over the same data channel; <b>Out-of-Band</b> delivers keys via a separate isolated channel.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
-            "What is Key Stretching and name two common key stretching algorithms?",
-            "Key stretching repeatedly hashes a password with salt (thousands of iterations) to make brute-force and rainbow table attacks computationally prohibitive.<br><br><b>Examples:</b> <b>PBKDF2</b>, <b>bcrypt</b>, <b>scrypt</b>, and <b>Argon2</b>.",
+            "What is the difference between a Trusted Platform Module (TPM) and a Hardware Security Module (HSM)?",
+            "<b>TPM</b> is an onboard endpoint microchip for hardware roots of trust; <b>HSM</b> is an enterprise appliance for centralized key operations.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
-            "What is Cryptographic Salting?",
-            "Adding a random unique string of characters to passwords before hashing, ensuring that two users with identical passwords produce <b>completely different hash outputs</b> and rendering precomputed <b>rainbow tables useless</b>.",
+            "What is the role of the TPM Endorsement Key (EK)?",
+            "A permanent private key burned into the TPM silicon at manufacture, establishing device authenticity.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
-            "What is Steganography and how is it commonly implemented in digital files?",
-            "The practice of hiding secret data within an ordinary, non-secret file (e.g., an image or audio file).<br><br>Commonly implemented using <b>Least Significant Bit (LSB)</b> insertion, altering the lowest bits of image pixels with imperceptible visual change.",
+            "In a TPM, what is the role of Platform Configuration Registers (PCRs)?",
+            "Store cryptographic hashes of boot firmware and OS loader states to verify <b>Secure Boot</b> integrity.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What are the four widely recognized key stretching algorithms?",
+            "1. <b>PBKDF2</b><br>2. <b>bcrypt</b><br>3. <b>scrypt</b><br>4. <b>Argon2</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Key Stretching?",
+            "Repeatedly hashing passwords through thousands of iterations to thwart GPU brute-force and rainbow table attacks.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In password security, what is Cryptographic Salting?",
+            "Adding unique random characters to each password before hashing to defeat precomputed rainbow tables.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In password security, what is a Cryptographic Pepper?",
+            "A secret constant value added to passwords before hashing, stored separately from the database.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In password hashing, what is Argon2?",
+            "The modern gold-standard password stretching algorithm offering memory-hard security and side-channel resistance.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In password hashing, what is bcrypt?",
+            "A key stretching algorithm based on the Blowfish cipher with an adaptable, scalable work factor.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In password hashing, what is scrypt?",
+            "A memory-hard key derivation function specifically designed to defeat GPU and ASIC hardware mining rigs.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
             "What is Post-Quantum Cryptography (PQC)?",
-            "Cryptographic algorithms (often lattice-based) specifically designed to be secure against attacks by both quantum computers and classical computers, intended to replace vulnerable RSA and ECC ciphers.",
+            "Cryptographic algorithms (typically lattice-based) secure against attacks by both quantum and classical supercomputers.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
         ),
         (
+            "How does Shor's Algorithm threaten modern cybersecurity?",
+            "A quantum algorithm that efficiently factors large primes and solves discrete logs, completely breaking RSA, DH, and ECC.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "How does Grover's Algorithm impact symmetric ciphers and hash functions?",
+            "Reduces effective key security by half, requiring AES-256 and SHA-384/512 to maintain quantum resilience.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What are the three primary methods of data obfuscation?",
+            "1. <b>Steganography</b><br>2. <b>Tokenization</b><br>3. <b>Data Masking</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Steganography?",
+            "The practice of concealing secret data inside ordinary non-secret cover media (e.g., images, audio, video).",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "How is Least Significant Bit (LSB) insertion used in digital steganography?",
+            "Replaces the lowest-order bit of each pixel or audio sample with secret payload bits with zero human-perceptible change.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Tokenization?",
+            "Replacing sensitive data (e.g., credit card PAN) with an unrelated random surrogate token mapped via a secure vault.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "How does Tokenization reduce PCI-DSS compliance scope for merchants?",
+            "Merchants never store raw payment card data, rendering stolen token databases useless to attackers.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is Data Masking?",
+            "Obscuring specific sensitive data characters for unauthorized viewers while preserving structural formatting.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is the difference between Static Data Masking and Dynamic Data Masking?",
+            "<b>Static</b> permanently alters copied database data for dev/test; <b>Dynamic</b> masks data in real-time based on user role.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What are the four core properties of a cryptographic hash function?",
+            "1. <b>One-Way (Irreversible)</b><br>2. <b>Deterministic</b><br>3. <b>Collision-Resistant</b><br>4. <b>Avalanche Effect</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In cryptographic hashing, what is Collision Resistance?",
+            "The mathematical difficulty of finding two different input messages that produce the identical hash digest.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In cryptographic hashing, what is the Avalanche Effect?",
+            "A property where altering a single input bit radically changes 50%+ of the output hash digest.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is the difference between MD5 and SHA-256?",
+            "<b>MD5 (128-bit)</b> is broken by collision vulnerabilities; <b>SHA-256</b> is the current secure industry standard.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is an HMAC (Hash-based Message Authentication Code)?",
+            "Combines a cryptographic hash function with a shared secret key to provide both <b>Integrity</b> and <b>Authenticity</b>.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "How does a Digital Signature work to provide both Integrity and Non-Repudiation?",
+            "Sender hashes message and encrypts hash with their <b>Private Key</b>; recipient decrypts with sender's <b>Public Key</b> to verify.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "Why can neither a hash nor symmetric encryption provide Non-Repudiation?",
+            "Hashes lack proof of identity, and symmetric keys are shared; only an asymmetric private key is uniquely held.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What are the four foundational pillars of Blockchain technology?",
+            "1. <b>Distributed Ledger</b><br>2. <b>Cryptographic Block Hashing</b><br>3. <b>Consensus Mechanisms</b><br>4. <b>Smart Contracts</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "In blockchain technology, what is a Distributed Ledger?",
+            "A decentralized, synchronized database replicated across independent network nodes without a single central authority.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "How does cryptographic block hashing provide Immutability in blockchain?",
+            "Each block embeds the hash of the preceding block; tampering with any record breaks all subsequent cryptographic links.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is a Smart Contract?",
+            "Self-executing program code stored on a blockchain that runs automatically when predetermined conditions are met.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What is the difference between Proof of Work (PoW) and Proof of Stake (PoS) consensus?",
+            "<b>PoW</b> relies on intensive mathematical puzzle computation; <b>PoS</b> selects validators based on staked token assets.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 Cryptography"
+        ),
+        (
+            "What are the five primary architectural components of a Public Key Infrastructure (PKI)?",
+            "1. <b>Certificate Authority (CA)</b><br>2. <b>Registration Authority (RA)</b><br>3. <b>Certificate Revocation List (CRL)</b><br>4. <b>Online Certificate Status Protocol (OCSP)</b><br>5. <b>Digital Certificates</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "In PKI, what is a Certificate Authority (CA)?",
+            "The trusted entity that validates, issues, digitally signs, and manages public key certificates.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "In PKI, what is a Registration Authority (RA)?",
+            "The identity-verification entity that vets applicants and approves CSRs before submitting them to the CA.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
             "What is a Certificate Signing Request (CSR)?",
-            "A formatted request generated by an applicant containing their <b>public key and identifying details</b> (FQDN, organization), submitted to a Certificate Authority (CA) to be signed into a digital certificate.",
+            "An applicant's formatted submission containing their public key and identity details, requesting CA signature.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
         ),
         (
             "What is the difference between a Root CA and an Intermediate CA?",
-            "<b>Root CA:</b> The top-level trust anchor holding the master self-signed certificate, kept securely offline to prevent compromise.<br><br><b>Intermediate CA:</b> Subordinate CA signed by the Root CA that handles day-to-day certificate issuance to end entities.",
+            "<b>Root CA</b> holds the master self-signed trust anchor kept offline; <b>Intermediate CA</b> issues operational certificates.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What is the difference between a Certificate Revocation List (CRL) and OCSP?",
+            "<b>CRL</b> is a periodically published static list of revoked certs; <b>OCSP</b> is an interactive real-time status query.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What problem does OCSP Stapling solve?",
+            "Web servers query the CA periodically and staple the signed status to the TLS handshake, preserving client privacy and speed.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What are the four major X.509 certificate formats and file extensions?",
+            "1. <b>PEM (.pem, .crt, .cer)</b><br>2. <b>DER (.der)</b><br>3. <b>PKCS#12 (.pfx, .p12)</b><br>4. <b>PKCS#7 (.p7b)</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What is the PEM certificate format?",
+            "Base64 ASCII encoded text format beginning with '-----BEGIN CERTIFICATE-----', standard on Linux/Apache.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What is the DER certificate format?",
+            "Binary encoded certificate format commonly used in Java platforms and Windows operating systems.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "Which certificate file format bundles both the public certificate and the private key in a password-protected file?",
+            "<b>PKCS#12 (.pfx or .p12)</b>.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What is the PKCS#7 (.p7b) certificate format?",
+            "Cryptographic message format storing public certificates and CA chains, which never includes the private key.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What is a Wildcard Certificate?",
+            "Secures a base domain and all first-level subdomains using an asterisk (e.g., <b>*.example.com</b>).",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What is a Subject Alternative Name (SAN) certificate?",
+            "Uses the X.509 SAN extension to secure multiple distinct domain names and IP addresses on a single certificate.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What are the three public SSL/TLS certificate validation tiers?",
+            "1. <b>Domain Validation (DV)</b><br>2. <b>Organization Validation (OV)</b><br>3. <b>Extended Validation (EV)</b>",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "In PKI, what is a Domain Validation (DV) certificate?",
+            "Verifies domain control only via automated DNS or email; fastest issuance with baseline trust.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "In PKI, what is an Extended Validation (EV) certificate?",
+            "Requires rigorous legal and physical entity vetting by the CA, providing the highest level of assurance.",
+            "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
+        ),
+        (
+            "What is Certificate Pinning in mobile and application security?",
+            "Hardcodes the expected server certificate or public key in client application code to block rogue CA spoofing.",
             "SY0-701 SY0-701::Domain1 SY0-701::1.4 PKI"
         ),
 

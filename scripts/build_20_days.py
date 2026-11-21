@@ -102,7 +102,15 @@ def get_20_day_mapping():
         "objective": "1.4 Cryptographic Solutions & PKI",
         "video_indices": [12, 13, 14, 15, 16, 17, 18, 19],
         "vault_notes": [
-            "01 - Domain 1 - General Security Concepts/1.4 - Cryptography, PKI & Encryption Solutions.md"
+            "01 - Domain 1 - General Security Concepts/1.4 - Cryptography, PKI & Encryption Solutions.md",
+            "00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 012 - Public Key Infrastructure - CA, RA, CRL & OCSP Stapling.md",
+            "00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 013 - Encrypting Data - Symmetric vs Asymmetric Ciphers & Data States.md",
+            "00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 014 - Key Exchange - Diffie-Hellman, ECDHE & Perfect Forward Secrecy.md",
+            "00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 015 - Encryption Technologies - TPM, HSM, Key Stretching & Post-Quantum.md",
+            "00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 016 - Obfuscation - Steganography, Tokenization & Data Masking.md",
+            "00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 017 - Hashing and Digital Signatures - SHA-2, SHA-3, HMAC & Non-Repudiation.md",
+            "00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 018 - Blockchain Technology - Distributed Ledgers, Immutability & Smart Contracts.md",
+            "00 - 20-Day Study Plan/Day 03 - Deep Dives/Video 019 - Certificates - X.509, Formats, Wildcards & SAN Types.md"
         ],
         "cards": [c for c in d1 if "1.4" in c[2]]
     }
