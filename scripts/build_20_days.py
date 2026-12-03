@@ -123,7 +123,13 @@ def get_20_day_mapping():
         "video_indices": [20, 21, 22, 23, 24, 25],
         "vault_notes": [
             "02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.1 - Threat Actors & Motivations.md",
-            "02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.2 - Threat Vectors & Attack Surfaces.md"
+            "02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.2 - Threat Vectors & Attack Surfaces.md",
+            "00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 020 - Threat Actors - APTs, Organized Crime, Insiders & Motivations.md",
+            "00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 021 - Common Threat Vectors - Attack Surfaces, Supply Chain & Shadow IT.md",
+            "00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 022 - Phishing - Spear Phishing, Whaling, Vishing, Smishing & BEC.md",
+            "00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 023 - Impersonation - Pretexting, Brand Spoofing & Typosquatting.md",
+            "00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 024 - Watering Hole Attacks - Reconnaissance, Compromise & Drive-By Delivery.md",
+            "00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 025 - Other Social Engineering - Cialdini Principles, Baiting & Misinformation.md"
         ],
         "cards": [c for c in d2 if any(k in c[2] for k in ["2.1", "2.2", "SupplyChain", "SocialEngineering"])]
     }

@@ -42,40 +42,58 @@ This domain evaluates your ability to analyze threat actors, identify diverse th
 
 ## Threat Actor Profiles
 
-| Threat Actor | Sophistication | Funding / Resources | Primary Motivation | Typical Targets & Tactics |
-| :--- | :--- | :--- | :--- | :--- |
-| **Nation-State / APT (Advanced Persistent Threat)** | Extremely High | Massive (Government funded) | Geopolitical, cyber espionage, strategic disruption, national advantage. | Critical infrastructure, defense contractors, government agencies. Uses zero-days, custom malware, long-term stealth. |
-| **Organized Crime** | High | Significant (Self-funded through cybercrime) | Direct financial gain. | Ransomware, banking Trojans, data extortion, credential selling on dark web marketplaces. |
-| **Insider Threat** | Varies (Low to High) | Low (Uses existing internal access) | Revenge, grievance, financial gain, accidental/negligence. | Sensitive internal databases, source code, trade secrets. Bypasses perimeter controls by leveraging authorized credentials. |
-| **Hacktivist** | Medium | Low to Moderate | Political, social, or environmental ideology. | Website defacement, Distributed Denial of Service (DDoS), leaking embarrassing internal emails. |
-| **Script Kiddie** | Low | Low (Open-source tools) | Notoriety, curiosity, thrills, bragging rights. | Publicly available exploit scripts, automated port scanners, off-the-shelf DDoS tools. |
-| **Competitors** | Moderate to High | Moderate to High | Corporate espionage, commercial advantage, theft of IP. | Product roadmaps, customer lists, proprietary algorithms. |
-| **Shadow IT** | Low to Moderate | Internal department funds | Convenience, productivity workarounds. | Unapproved cloud SaaS apps, unsanctioned network equipment, creating unmonitored blind spots. |
+| Threat Actor | Origin | Sophistication | Funding / Resources | Primary Motivation | Typical Targets & Tactics |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Nation-State / APT (Advanced Persistent Threat)** | External | Extremely High | Massive (Government funded) | Geopolitical, cyber espionage, strategic disruption, war. | Critical infrastructure, defense contractors, government agencies. Uses zero-days, custom malware, long-term stealth. |
+| **Organized Crime** | External | High | Significant (Self-funded through cybercrime) | Direct financial gain. | Ransomware, banking Trojans, BEC, data extortion, credential selling on dark web marketplaces. |
+| **Insider Threat** | Internal | Varies (Low to High) | Low (Uses existing internal access) | Revenge, grievance, financial gain, accidental/negligence. | Sensitive internal databases, source code, trade secrets. Bypasses perimeter controls by leveraging authorized credentials. |
+| **Hacktivist** | External | Medium | Low to Moderate | Political, social, or environmental ideology. | Website defacement, Distributed Denial of Service (DDoS), leaking embarrassing internal emails. |
+| **Unskilled Attacker (Script Kiddie)** | External | Low | Low (Open-source tools) | Notoriety, curiosity, thrills, chaos. | Publicly available exploit scripts, automated port scanners, off-the-shelf DDoS tools. |
+| **Competitors** | External | Moderate to High | Moderate to High | Corporate espionage, commercial advantage, theft of IP. | Product roadmaps, customer lists, proprietary algorithms. |
+| **Shadow IT** | Internal | Low to Moderate | Internal department funds | Convenience, productivity workarounds. | Unapproved cloud SaaS apps, unsanctioned network equipment, creating unmonitored blind spots. |
 
 ---
 
 ## Threat Actor Attributes
 - **Internal vs. External:** Internal actors already possess authenticated access and physical or logical proximity; external actors must penetrate external perimeters.
 - **Resources & Funding:** Determines how long an actor can sustain an attack campaign (e.g., nation-states maintain multi-year persistent footholds).
-- **Sophistication:** Ranges from using pre-packaged automated scripts to engineering novel hardware implants and multi-stage zero-day chains.
+- **Level of Sophistication & Capability:** Ranges from using pre-packaged automated scripts to engineering novel hardware implants and multi-stage zero-day chains.
+
+---
+
+## Common Threat Actor Motivations
+- **Data Exfiltration:** Silently copying proprietary blueprints, PII, or classified records out of the network.
+- **Espionage:** Sustained intelligence gathering against nation-states or corporate competitors.
+- **Service Disruption:** Taking down critical services via DDoS or destructive wiper malware.
+- **Blackmail / Extortion:** Coercing victims via ransomware encryption or threatening public leaks of stolen data.
+- **Financial Gain:** Direct theft via BEC wire fraud, credential sales, or financial malware.
+- **Philosophical / Political Beliefs:** Ideological activism targeting government or corporate policies.
+- **Revenge & Chaos:** Retaliation by disgruntled insiders or disruption for thrills.
+
+---
+
+## 🔗 Day 04 In-Depth Video Guide
+- [[00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 020 - Threat Actors - APTs, Organized Crime, Insiders & Motivations|Video 020: Threat Actors & Motivations]]
 """
 
     notes["02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.2 - Threat Vectors & Attack Surfaces.md"] = """# 2.2 Threat Vectors & Attack Surfaces
 
 ## 1. Threat Vectors (Pathways of Attack)
-A threat vector is the pathway or mechanism an adversary uses to gain unauthorized access or deliver a payload.
+A **threat vector** is the specific pathway or mechanism an adversary uses to gain unauthorized access or deliver a payload.
 
-- **Email & Messaging:** The #1 primary attack vector globally (phishing, malicious macro attachments, link-based credential harvesting).
-- **Web & Browsing:** Drive-by downloads, compromised third-party JavaScript libraries, watering hole attacks.
-- **Wireless Networks:** Unsecured Wi-Fi, rogue APs, Bluetooth attacks (bluesnarfing).
-- **Removable Media:** USB flash drive drops (Baiting), rogue Rubber Ducky keystroke injection devices.
-- **Supply Chain:** Compromising an upstream software vendor (e.g., SolarWinds Orion backdoor) or third-party hardware provider to breach downstream clients.
-- **Cloud & Shadow IT:** Misconfigured cloud storage buckets (e.g., public AWS S3 buckets), unmonitored SaaS accounts.
+- **Message-Based (Email, SMS, IM):** The #1 primary attack vector globally (phishing, smishing, malicious macros, credential harvesting, collaboration chat lures).
+- **Image-Based & File-Based:** Steganographic payloads, QR code phishing (Quishing), malicious PDFs, ISO containers, and trojanized installers.
+- **Voice Calls (Vishing):** Phone/VoIP social engineering leveraging spoofed Caller ID or AI voice cloning.
+- **Removable Devices:** USB flash drive drops (Baiting), rogue BadUSB / Rubber Ducky HID keystroke injection devices.
+- **Vulnerable Software & Unsupported (EOL) Systems:** Unpatched CVEs or legacy systems past End-of-Life requiring compensating controls (VLAN isolation/air gap).
+- **Unsecure Networks:** Open Wi-Fi, deprecated wireless encryption, unprotected lobby Ethernet jacks (mitigated via 802.1X NAC and VPNs).
+- **Supply Chain (MSPs, Vendors, Suppliers):** Compromising an upstream software vendor (e.g., SolarWinds Orion backdoor), Managed Service Provider (MSP), or hardware supplier to breach downstream clients.
+- **Human Vectors & Social Engineering:** Phishing, Spear Phishing, Whaling, BEC, Impersonation, Pretexting, Typosquatting, Watering Hole attacks, Baiting, Quid Pro Quo, and Disinformation.
 
 ---
 
 ## 2. Attack Surfaces
-An attack surface is the total sum of all reachable entry points, interfaces, and vulnerabilities where an unauthorized user can try to enter or extract data.
+An **attack surface** is the total sum of all reachable entry points, interfaces, and vulnerabilities where an unauthorized user can try to enter or extract data.
 
 ```
                     ┌──────────────────────────────┐
@@ -89,11 +107,20 @@ firewall rules, Wi-Fi     services, unpatched code  to social engineering
 ```
 
 ### Attack Surface Reduction (ASR) Strategies:
-1. **Port & Service Hardening:** Close all non-essential ports; disable unused network protocols and daemons.
+1. **Port & Service Hardening:** Close all non-essential open service ports; disable unused network protocols and daemons.
 2. **Principle of Least Privilege (PoLP):** Restrict user and service account privileges to only what is strictly necessary.
 3. **Application Allowlisting:** Permit only explicitly approved and cryptographically hashed software binaries to run.
-4. **Network Segmentation:** Isolate sensitive databases and management planes from public-facing or user subnets.
+4. **Network Segmentation:** Isolate sensitive databases, EOL systems, and management planes from public-facing or user subnets.
 5. **Removing Default Credentials:** Force password changes immediately upon device deployment.
+
+---
+
+## 🔗 Day 04 In-Depth Video Guides
+- [[00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 021 - Common Threat Vectors - Attack Surfaces, Supply Chain & Shadow IT|Video 021: Common Threat Vectors & Attack Surfaces]]
+- [[00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 022 - Phishing - Spear Phishing, Whaling, Vishing, Smishing & BEC|Video 022: Phishing Variants & BEC]]
+- [[00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 023 - Impersonation - Pretexting, Brand Spoofing & Typosquatting|Video 023: Impersonation, Pretexting & Typosquatting]]
+- [[00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 024 - Watering Hole Attacks - Reconnaissance, Compromise & Drive-By Delivery|Video 024: Watering Hole Attacks]]
+- [[00 - 20-Day Study Plan/Day 04 - Deep Dives/Video 025 - Other Social Engineering - Cialdini Principles, Baiting & Misinformation|Video 025: Social Engineering Principles, Baiting & Disinformation]]
 """
 
     notes["02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.3 - Vulnerability Types & Exposures.md"] = """# 2.3 Vulnerability Types & Exposures
@@ -229,42 +256,313 @@ Air Gaps, 802.1X        Application Allowlisting    Anti-CSRF Tokens, WAF
 
 def get_domain2_flashcards():
     cards = [
-        # 2.1 Threat Actors
+        # 2.1 Threat Actors & Motivations (Day 04)
         (
-            "What distinguishes an Advanced Persistent Threat (APT) / Nation-State actor from other threat actors?",
-            "APTs are <b>government-sponsored, highly funded, exceptionally sophisticated</b>, and focus on long-term cyber espionage or strategic infrastructure disruption with stealthy persistence, often utilizing zero-day exploits.",
+            "What are the three core attributes used to classify threat actors in Security+?",
+            "1. <b>Internal vs. External</b><br>2. <b>Resources & Funding</b><br>3. <b>Level of Sophistication & Capability</b>",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        (
+            "What are the seven primary threat actor categories tested in CompTIA Security+ SY0-701?",
+            "1. <b>Nation-State / APT</b><br>2. <b>Organized Crime</b><br>3. <b>Insider Threat</b><br>4. <b>Hacktivist</b><br>5. <b>Unskilled Attacker (Script Kiddie)</b><br>6. <b>Competitors</b><br>7. <b>Shadow IT</b>",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        (
+            "What is a Nation-State / Advanced Persistent Threat (APT) actor?",
+            "A government-sponsored, heavily funded adversary focused on long-term stealth espionage or critical infrastructure disruption.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
         ),
         (
             "What is the primary motivation of an Organized Crime cyber threat group?",
-            "<b>Financial gain</b> (e.g., ransomware deployment, extortion, dark web credential selling, financial fraud).",
+            "Direct <b>financial gain</b> through ransomware, extortion, banking fraud, and dark web data sales.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
         ),
         (
-            "Why do Insider Threats represent one of the most dangerous threat vectors?",
-            "Insiders <b>already have authorized legitimate credentials and physical/logical access</b>, allowing them to bypass external perimeter security controls without raising immediate intrusion alerts.",
+            "Why do Insider Threats represent one of the most dangerous threat categories?",
+            "They already possess authorized credentials and internal access, bypassing external perimeter defenses.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        (
+            "What is the difference between a Malicious Insider and an Unintentional Insider?",
+            "<b>Malicious</b> intentionally harms or steals data; <b>Unintentional</b> causes breaches through negligence or human error.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
         ),
         (
             "What is a Hacktivist?",
-            "A threat actor motivated by <b>political, environmental, or social ideology</b> (frequently engaging in website defacement, data leaks, or DDoS attacks).",
+            "A threat actor driven by political, social, or environmental ideology using defacement, DDoS, or leaks.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
         ),
         (
-            "What is Shadow IT and what security risk does it introduce?",
-            "Information technology systems, software, or cloud services deployed by employees or departments <b>without IT or security team approval</b>, creating unmonitored blind spots and unmanaged attack surfaces.",
+            "What is an Unskilled Attacker (Script Kiddie)?",
+            "A low-sophistication actor relying on pre-built public exploit tools for curiosity, thrills, or notoriety.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
         ),
-        # 2.2 Threat Vectors & Attack Surfaces
+        (
+            "What is the primary motivation of a Competitor threat actor?",
+            "Corporate espionage and commercial advantage through theft of intellectual property, blueprints, or customer lists.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        (
+            "What is Shadow IT, and what security risk does it introduce?",
+            "Unapproved hardware, software, or cloud apps deployed without IT oversight, creating unmonitored attack surfaces.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        (
+            "What are six common threat actor motivations listed in SY0-701?",
+            "1. <b>Data Exfiltration</b><br>2. <b>Espionage</b><br>3. <b>Service Disruption</b><br>4. <b>Blackmail / Extortion</b><br>5. <b>Financial Gain</b><br>6. <b>Philosophical / Political Beliefs</b>",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        (
+            "What is Data Exfiltration as a threat actor motivation?",
+            "Unauthorized copying and transfer of sensitive intellectual property, PII, or classified files out of a network.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        (
+            "What is Service Disruption as a threat actor motivation?",
+            "Degrading or halting system availability through DDoS attacks, wipers, or infrastructure sabotage.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        (
+            "What is Blackmail / Extortion as a threat actor motivation?",
+            "Coercing victims into paying ransom by encrypting data or threatening public release of stolen files.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.1 ThreatActors"
+        ),
+        # 2.2 Threat Vectors & Attack Surfaces (Day 04)
         (
             "What is the difference between a Threat Vector and an Attack Surface?",
-            "<b>Threat Vector:</b> The specific path or mechanism used to deliver an attack (e.g., phishing email, malicious USB).<br><br><b>Attack Surface:</b> The total sum of all reachable entry points and vulnerabilities exposed to potential adversaries across an environment.",
+            "<b>Threat Vector</b> is the specific attack pathway; <b>Attack Surface</b> is the total sum of all reachable entry points.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 ThreatVectors"
+        ),
+        (
+            "What are six common enterprise threat vector categories in SY0-701?",
+            "1. <b>Message-Based (Email, SMS, IM)</b><br>2. <b>Image & File-Based</b><br>3. <b>Voice Calls</b><br>4. <b>Removable Devices</b><br>5. <b>Vulnerable / Unsupported Systems</b><br>6. <b>Supply Chain</b>",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 ThreatVectors"
+        ),
+        (
+            "Which threat vector is the #1 primary initial access pathway in enterprise breaches?",
+            "<b>Message-based vectors</b> (specifically phishing emails with malicious links or attachments).",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 ThreatVectors"
+        ),
+        (
+            "How does a BadUSB (Rubber Ducky) device exploit the removable media threat vector?",
+            "Impersonates a trusted USB keyboard (HID) to automatically inject malicious keystrokes and commands.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 ThreatVectors"
+        ),
+        (
+            "What is the security risk of Unsupported Systems (End-of-Life / EOL)?",
+            "No longer receive vendor security patches, leaving newly discovered vulnerabilities permanently exploitable.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 ThreatVectors"
+        ),
+        (
+            "How should an organization mitigate an End-of-Life (EOL) system that cannot be immediately replaced?",
+            "Deploy <b>compensating controls</b> such as strict VLAN isolation, network segmentation, or air-gapping.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 ThreatVectors"
+        ),
+        (
+            "What is the security risk of Open Service Ports and Default Credentials?",
+            "Unnecessary listening ports widen the network attack surface, while unchanged factory logins allow instant automated compromise.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.2 ThreatVectors"
         ),
         (
             "What is a Supply Chain Attack?",
-            "An attack where adversaries compromise an upstream vendor, supplier, or software dependency (e.g., SolarWinds Orion) to inject malicious code that distributes downstream into client networks.",
+            "Compromising an upstream vendor, supplier, or software update pipeline to breach trusted downstream client networks.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.2 SupplyChain"
+        ),
+        (
+            "What are the three primary Supply Chain threat vector targets in SY0-701?",
+            "1. <b>Managed Service Providers (MSPs)</b><br>2. <b>Software Vendors</b><br>3. <b>Hardware Suppliers</b>",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 SupplyChain"
+        ),
+        (
+            "Why are Managed Service Providers (MSPs) high-value targets in supply chain attacks?",
+            "Compromising one MSP's remote management tools grants privileged access to all downstream client networks.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 SupplyChain"
+        ),
+        (
+            "What is Attack Surface Reduction (ASR)?",
+            "Minimizing reachable entry points by closing unused ports, disabling unneeded services, and enforcing least privilege.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.2 ThreatVectors"
+        ),
+        # 2.2 / 2.4 Social Engineering, Phishing, Impersonation & Watering Hole (Day 04)
+        (
+            "What are the six major Phishing attack variants tested in Security+?",
+            "1. <b>Bulk Phishing</b><br>2. <b>Spear Phishing</b><br>3. <b>Whaling</b><br>4. <b>Vishing</b><br>5. <b>Smishing</b><br>6. <b>Business Email Compromise (BEC)</b>",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Bulk (Standard) Phishing?",
+            "Broad, untargeted fraudulent emails sent en masse to harvest credentials or deliver malware.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Spear Phishing?",
+            "Highly customized phishing targeting a specific individual, department, or organization using researched intelligence.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Whaling?",
+            "Targeted spear phishing specifically aimed at high-profile corporate executives (e.g., CEO, CFO, board members).",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Vishing (Voice Phishing)?",
+            "Social engineering over phone or VoIP calls using spoofed Caller ID or AI voice cloning to extract credentials.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Smishing (SMS Phishing)?",
+            "Fraudulent SMS text messages containing malicious links or urgent lures targeting mobile device users.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Quishing (QR Code Phishing)?",
+            "Embedding malicious URLs inside QR code images to bypass email link scanners and redirect mobile devices.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Business Email Compromise (BEC)?",
+            "Impersonating an executive or trusted vendor via email to trick finance staff into fraudulent wire transfers.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is the most effective procedural defense against Business Email Compromise (BEC) wire fraud?",
+            "<b>Out-of-band verification</b> via a known trusted phone number combined with dual-approval controls.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "Why does FIDO2 / WebAuthn MFA defend effectively against real-time phishing proxies?",
+            "Cryptographically binds authentication to the legitimate origin domain, refusing to sign in on spoofed sites.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Impersonation in social engineering?",
+            "Assuming the identity of a trusted person, authority figure, or brand to manipulate victims into compliance.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Pretexting?",
+            "Fabricating a believable scenario or backstory to engage a victim and extract sensitive data or access.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Brand Impersonation?",
+            "Cloning trusted corporate brands, login portals, or support channels to lower victim skepticism and steal credentials.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Typosquatting (URL Hijacking)?",
+            "Registering common misspellings of legitimate domains (e.g., exampel.com) to capture mistyped traffic.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is a Homograph (IDN) Attack?",
+            "Using visually identical non-Latin Unicode characters in a domain name to spoof a legitimate brand URL.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Subdomain Spoofing in a phishing URL?",
+            "Placing a trusted brand name as a subdomain of an attacker-controlled root domain (e.g., bank.com.evil.xyz).",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is the difference between Tailgating and Piggybacking?",
+            "<b>Tailgating</b> follows an authorized person without consent; <b>Piggybacking</b> enters with the authorized person's tricked consent.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is a Watering Hole Attack?",
+            "Compromising a legitimate third-party website routinely visited by a target group to infect visitors.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "Why do attackers filter visitor IP addresses in a sophisticated Watering Hole attack?",
+            "Delivers exploits exclusively to the target organization's IP range, preserving stealth and protecting zero-days.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "How does a Watering Hole attack bypass enterprise email security gateways?",
+            "Infects victims during routine outbound web browsing to a trusted third-party site with zero inbound emails.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What are the primary endpoint defenses against a Watering Hole drive-by download?",
+            "Prompt browser/OS patching, Least Privilege (no local admin), EDR monitoring, and Remote Browser Isolation.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What are the six psychological principles of influence exploited in social engineering?",
+            "1. <b>Authority</b><br>2. <b>Intimidation</b><br>3. <b>Consensus / Social Proof</b><br>4. <b>Scarcity</b><br>5. <b>Familiarity / Liking</b><br>6. <b>Trust & Urgency</b>",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "In social engineering, how does an attacker exploit Authority?",
+            "Invokes executive titles, uniforms, or official rank to trigger automatic human obedience.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "In social engineering, how does an attacker exploit Intimidation?",
+            "Uses threats of firing, legal consequences, or aggressive anger to bully victims into bypassing controls.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "In social engineering, how does an attacker exploit Consensus (Social Proof)?",
+            "Claims peers or other departments already complied to leverage herd mentality and lower skepticism.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "In social engineering, how does an attacker exploit Scarcity?",
+            "Creates fear of missing out (FOMO) by claiming an offer, prize, or resource is strictly limited.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "In social engineering, how does an attacker exploit Familiarity (Liking)?",
+            "Builds rapport, flattery, or shared personal interests so victims lower defenses out of goodwill.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "In social engineering, how does an attacker exploit Urgency?",
+            "Imposes artificial tight deadlines to induce panic and stop victims from pausing to verify requests.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Baiting in social engineering?",
+            "Using a physical or digital lure (e.g., infected USB labeled 'Salaries') to exploit curiosity or greed.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Quid Pro Quo in social engineering?",
+            "Promising a fake service, IT fix, or reward in exchange for sensitive credentials or security bypasses.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is a Hoax in social engineering?",
+            "A fabricated warning or chain story circulated to cause panic, waste IT time, or trick users into deleting files.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is the difference between Misinformation and Disinformation?",
+            "<b>Misinformation</b> is false information shared unintentionally; <b>Disinformation</b> is deliberately fabricated to deceive.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is an Influence Campaign?",
+            "Coordinated disinformation operations using fake accounts or deepfakes to sway public opinion or damage reputations.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Shoulder Surfing, and what is its primary physical defense?",
+            "Observing a victim's screen or keyboard directly; mitigated by polarized <b>privacy screens (filters)</b>.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is Dumpster Diving, and what is its primary defense?",
+            "Searching physical trash for sensitive documents or credentials; mitigated by <b>cross-cut shredding</b> and Clean Desk Policies.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
+        ),
+        (
+            "What is an Invoice Scam?",
+            "Submitting fraudulent or altered vendor bills hoping finance teams pay them without three-way verification.",
+            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
         ),
         # 2.3 Vulnerability Types
         (
@@ -307,21 +605,6 @@ def get_domain2_flashcards():
             "What is a Rootkit?",
             "A stealthy malicious software package designed to operate at the kernel or hypervisor level (Ring 0), actively intercepting OS APIs to hide its files, network connections, and processes from detection.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.4 Malware"
-        ),
-        (
-            "What is the difference between Spear Phishing and Whaling?",
-            "<b>Spear Phishing:</b> Highly customized phishing targeting a specific individual, group, or department using researched intelligence.<br><br><b>Whaling:</b> A targeted spear-phishing attack specifically directed against high-level corporate executives (e.g., CEO, CFO, board members).",
-            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
-        ),
-        (
-            "What is a Watering Hole Attack?",
-            "An attack where adversaries compromise a legitimate third-party website known to be routinely visited by employees of a target organization in order to infect them.",
-            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
-        ),
-        (
-            "In social engineering, what psychological principles are attackers abusing when they claim an account will be permanently deleted in 15 minutes unless verified?",
-            "<b>Urgency</b> and <b>Scarcity / Fear</b>.",
-            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
         ),
         (
             "How does ARP Poisoning facilitate a Man-in-the-Middle (On-Path) attack on a local LAN?",
@@ -376,11 +659,6 @@ def get_domain2_flashcards():
             "SY0-701 SY0-701::Domain2 SY0-701::2.3 WebAttacks"
         ),
         (
-            "What is Typosquatting (URL Hijacking)?",
-            "Registering domain names that are common misspellings or typographical errors of well-known legitimate websites (e.g., `exampel.com` instead of `example.com`) to harvest credentials or distribute malware.",
-            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
-        ),
-        (
             "What is a Replay Attack and how do modern protocols defend against it?",
             "An attack where valid network data transmission is intercepted and maliciously repeated or delayed.<br><br><b>Defenses:</b> Cryptographic <b>Nonces</b> (numbers used once), <b>Timestamps</b> (e.g., Kerberos 5-minute threshold), and dynamic session tokens.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.4 NetworkAttacks"
@@ -394,11 +672,6 @@ def get_domain2_flashcards():
             "What is Shimming vs Skimming in payment card attacks?",
             "<b>Skimming:</b> Physical device placed over a card reader to steal magnetic stripe data.<br><br><b>Shimming:</b> Extremely thin flexible circuit board inserted inside a card reader slot to intercept data directly from modern EMV chip cards.",
             "SY0-701 SY0-701::Domain2 SY0-701::2.4 PhysicalAttacks"
-        ),
-        (
-            "What is Business Email Compromise (BEC)?",
-            "A targeted spear-phishing attack where an attacker impersonates a company executive, attorney, or trusted vendor to trick an authorized employee (usually in finance/accounting) into wiring funds or redirecting payroll.",
-            "SY0-701 SY0-701::Domain2 SY0-701::2.4 SocialEngineering"
         ),
 
     ]
