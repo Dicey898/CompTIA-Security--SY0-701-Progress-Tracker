@@ -24,14 +24,14 @@ Every single video below includes its **direct YouTube URL** (with playlist cont
 - [x] **#009** – [Deception and Disruption - CompTIA Security+SY0-701 - 1.2](https://www.youtube.com/watch?v=X_qfMVty4ts&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=9) `[Day 02]`
 - [x] **#010** – [Change Management - CompTIA Security+ SY0-701 - 1.3](https://www.youtube.com/watch?v=48wRbMdHFVI&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=10) `[Day 02]`
 - [x] **#011** – [Technical Change Management - CompTIA Security+ SY0-701 - 1.3](https://www.youtube.com/watch?v=H9TYNjcpl-0&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=11) `[Day 02]`
-- [ ] **#012** – [Public Key Infrastructure - CompTIA Security+ Sy0-701 - 1.4](https://www.youtube.com/watch?v=xHAMEF7-inQ&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=12) `[Day 03]`
-- [ ] **#013** – [Encrypting Data - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=jpsc4c7lntw&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=13) `[Day 03]`
-- [ ] **#014** – [Key Exchange - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=U6BWn81P5Ec&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=14) `[Day 03]`
-- [ ] **#015** – [Encryption Technologies - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=u61J0xR_XPU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=15) `[Day 03]`
-- [ ] **#016** – [Obfuscation - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=LfuTMzZke4g&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=16) `[Day 03]`
-- [ ] **#017** – [Hashing and Digital Signatures - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=EcGmQjl6XEo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=17) `[Day 03]`
-- [ ] **#018** – [Blockchain Technology - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=-wqU_2ToP1M&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=18) `[Day 03]`
-- [ ] **#019** – [Certificates - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=cLa94BZH_9s&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=19) `[Day 03]`
+- [x] **#012** – [Public Key Infrastructure - CompTIA Security+ Sy0-701 - 1.4](https://www.youtube.com/watch?v=xHAMEF7-inQ&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=12) `[Day 03]`
+- [x] **#013** – [Encrypting Data - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=jpsc4c7lntw&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=13) `[Day 03]`
+- [x] **#014** – [Key Exchange - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=U6BWn81P5Ec&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=14) `[Day 03]`
+- [x] **#015** – [Encryption Technologies - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=u61J0xR_XPU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=15) `[Day 03]`
+- [x] **#016** – [Obfuscation - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=LfuTMzZke4g&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=16) `[Day 03]`
+- [x] **#017** – [Hashing and Digital Signatures - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=EcGmQjl6XEo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=17) `[Day 03]`
+- [x] **#018** – [Blockchain Technology - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=-wqU_2ToP1M&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=18) `[Day 03]`
+- [x] **#019** – [Certificates - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=cLa94BZH_9s&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=19) `[Day 03]`
 ## 📺 Section 2: Threats, Vulnerabilities, and Mitigations (Domain 2)
 
 - [ ] **#020** – [Threat Actors - CompTIA Security+ SY0-701 - 2.1](https://www.youtube.com/watch?v=6xUH0t6ugIM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=20) `[Day 04]`

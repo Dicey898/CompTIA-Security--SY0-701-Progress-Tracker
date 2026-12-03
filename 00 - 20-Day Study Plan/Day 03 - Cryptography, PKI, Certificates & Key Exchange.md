@@ -8,12 +8,12 @@
 ## 🎯 Day 03 Goals & Overview
 Welcome to Day 03 of your CompTIA Security+ (SY0-701) journey! Today explores the mathematical and structural backbone of modern cybersecurity: **Cryptography and Public Key Infrastructure (PKI)**. You will master symmetric and asymmetric ciphers, the three states of digital data, Diffie-Hellman key exchange and Perfect Forward Secrecy (PFS), hardware cryptographic processors (TPM and HSM), key stretching and post-quantum cryptography, data obfuscation techniques, hashing and digital signatures, blockchain distributed ledgers, and the complete X.509 digital certificate lifecycle.
 
-- [ ] Watch today's assigned Professor Messer YouTube modules (Videos #012 through #019).
-- [ ] Review each video's dedicated deep-dive study note in `Day 03 - Deep Dives/`.
-- [ ] Read and annotate the core Domain 1 vault note:
+- [x] Watch today's assigned Professor Messer YouTube modules (Videos #012 through #019).
+- [x] Review each video's dedicated deep-dive study note in `Day 03 - Deep Dives/`.
+- [x] Read and annotate the core Domain 1 vault note:
   - [[01 - Domain 1 - General Security Concepts/1.4 - Cryptography, PKI & Encryption Solutions|1.4 Cryptography, PKI & Encryption Solutions]]
-- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day03_Cryptography_PKI_Certificates__Key_Exchange.tsv` (69 cards).
-- [ ] Complete the self-check recall challenge at the bottom of this note.
+- [x] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day03_Cryptography_PKI_Certificates__Key_Exchange.tsv` (69 cards).
+- [x] Complete the self-check recall challenge at the bottom of this note.
 
 ---
 
