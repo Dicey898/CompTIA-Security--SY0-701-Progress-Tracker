@@ -141,7 +141,12 @@ def get_20_day_mapping():
         "objective": "2.3 Vulnerability Types & Exposures",
         "video_indices": [26, 27, 28, 29, 30],
         "vault_notes": [
-            "02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.3 - Vulnerability Types & Exposures.md"
+            "02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.3 - Vulnerability Types & Exposures.md",
+            "00 - 20-Day Study Plan/Day 05 - Deep Dives/Video 026 - Memory Injections - DLL Injection, Process Hollowing & Defenses.md",
+            "00 - 20-Day Study Plan/Day 05 - Deep Dives/Video 027 - Buffer Overflows - Stack, Heap, Integer Overflows & ASLR-DEP.md",
+            "00 - 20-Day Study Plan/Day 05 - Deep Dives/Video 028 - Race Conditions - TOCTOU, TOC-TOU Exploits & Locking Defenses.md",
+            "00 - 20-Day Study Plan/Day 05 - Deep Dives/Video 029 - Malicious Updates - Supply Chain Poisoning, Code Signing & Verification.md",
+            "00 - 20-Day Study Plan/Day 05 - Deep Dives/Video 030 - Operating System Vulnerabilities - Kernel Flaws, Zero-Days & Patch Management.md"
         ],
         "cards": [c for c in d2 if any(k in c[2] for k in ["Vulnerabilities", "Directory Traversal"])]
     }

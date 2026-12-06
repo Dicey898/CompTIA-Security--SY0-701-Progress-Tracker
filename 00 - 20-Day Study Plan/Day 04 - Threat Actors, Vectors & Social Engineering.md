@@ -8,13 +8,13 @@
 ## 🎯 Day 04 Goals & Overview
 Welcome to **Domain 2 (22% of the Exam)**! Day 04 lays the adversary foundation for the entire threat landscape. You will learn how to profile threat actors by origin, funding, sophistication, and motivation; distinguish threat vectors from attack surfaces; trace upstream supply chain compromises; and dissect every major social engineering technique—from Spear Phishing, Whaling, and Business Email Compromise (BEC) to Pretexting, Typosquatting, Watering Hole attacks, Cialdini's 6 psychological triggers, and Disinformation campaigns.
 
-- [ ] Watch today's assigned Professor Messer YouTube modules (Videos #020 through #025).
-- [ ] Review each video's dedicated deep-dive study note in `Day 04 - Deep Dives/`.
-- [ ] Read and annotate the core Domain 2 vault notes:
+- [x] Watch today's assigned Professor Messer YouTube modules (Videos #020 through #025).
+- [x] Review each video's dedicated deep-dive study note in `Day 04 - Deep Dives/`.
+- [x] Read and annotate the core Domain 2 vault notes:
   - [[02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.1 - Threat Actors & Motivations|2.1 Threat Actors & Motivations]]
   - [[02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.2 - Threat Vectors & Attack Surfaces|2.2 Threat Vectors & Attack Surfaces]]
-- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day04_Threat_Actors_Vectors__Social_Engineering.tsv` (61 cards).
-- [ ] Complete the self-check recall challenge at the bottom of this note.
+- [x] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day04_Threat_Actors_Vectors__Social_Engineering.tsv` (61 cards).
+- [x] Complete the self-check recall challenge at the bottom of this note.
 
 ---
 

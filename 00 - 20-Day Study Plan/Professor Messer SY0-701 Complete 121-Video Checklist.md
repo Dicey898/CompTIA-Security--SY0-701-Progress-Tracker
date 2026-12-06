@@ -34,12 +34,12 @@ Every single video below includes its **direct YouTube URL** (with playlist cont
 - [x] **#019** – [Certificates - CompTIA Security+ SY0-701 - 1.4](https://www.youtube.com/watch?v=cLa94BZH_9s&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=19) `[Day 03]`
 ## 📺 Section 2: Threats, Vulnerabilities, and Mitigations (Domain 2)
 
-- [ ] **#020** – [Threat Actors - CompTIA Security+ SY0-701 - 2.1](https://www.youtube.com/watch?v=6xUH0t6ugIM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=20) `[Day 04]`
-- [ ] **#021** – [Common Threat Vectors - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=4lAbGpTDZ18&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=21) `[Day 04]`
-- [ ] **#022** – [Phishing - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=9SD6DRCKZFU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=22) `[Day 04]`
-- [ ] **#023** – [Impersonation - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=X3yoNAVuKwA&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=23) `[Day 04]`
-- [ ] **#024** – [Watering Hole Attacks - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=z413PV6l_Ys&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=24) `[Day 04]`
-- [ ] **#025** – [Other Social Engineering Attacks - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=akoDmeV3LQo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=25) `[Day 04]`
+- [x] **#020** – [Threat Actors - CompTIA Security+ SY0-701 - 2.1](https://www.youtube.com/watch?v=6xUH0t6ugIM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=20) `[Day 04]`
+- [x] **#021** – [Common Threat Vectors - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=4lAbGpTDZ18&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=21) `[Day 04]`
+- [x] **#022** – [Phishing - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=9SD6DRCKZFU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=22) `[Day 04]`
+- [x] **#023** – [Impersonation - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=X3yoNAVuKwA&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=23) `[Day 04]`
+- [x] **#024** – [Watering Hole Attacks - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=z413PV6l_Ys&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=24) `[Day 04]`
+- [x] **#025** – [Other Social Engineering Attacks - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=akoDmeV3LQo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=25) `[Day 04]`
 - [ ] **#026** – [Memory Injections - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=kBcTczu8FsM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=26) `[Day 05]`
 - [ ] **#027** – [Buffer Overflows - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=0-qeeI5jTqU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=27) `[Day 05]`
 - [ ] **#028** – [Race Conditions - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=MKptc1lPSw8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=28) `[Day 05]`
