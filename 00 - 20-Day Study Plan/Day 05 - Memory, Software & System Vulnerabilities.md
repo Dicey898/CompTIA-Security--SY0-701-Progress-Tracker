@@ -8,12 +8,12 @@
 ## 🎯 Day 05 Goals & Overview
 Welcome to Day 05 of your CompTIA Security+ (SY0-701) journey! Today dives beneath the application layer into **low-level memory, concurrency, software update pipelines, and core operating system vulnerabilities**. You will master how attackers inject code into live RAM (DLL Injection, Reflective DLLs, Process Hollowing), overflow stack/heap/integer boundaries, exploit microsecond TOCTOU race conditions, weaponize trusted software update channels, and abuse Ring 0 kernel flaws and zero-day vulnerabilities—plus every OS and compiler defense (ASLR, DEP, Stack Canaries, Atomic Operations, Code Signing, Virtual Patching) tested on the exam.
 
-- [ ] Watch today's assigned Professor Messer YouTube modules (Videos #026 through #030).
-- [ ] Review each video's dedicated deep-dive study note in `Day 05 - Deep Dives/`.
-- [ ] Read and annotate the core Domain 2 vault note:
+- [x] Watch today's assigned Professor Messer YouTube modules (Videos #026 through #030).
+- [x] Review each video's dedicated deep-dive study note in `Day 05 - Deep Dives/`.
+- [x] Read and annotate the core Domain 2 vault note:
   - [[02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.3 - Vulnerability Types & Exposures|2.3 Vulnerability Types & Exposures]]
-- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day05_Memory_Software__System_Vulnerabilities.tsv` (50 cards).
-- [ ] Complete the self-check recall challenge at the bottom of this note.
+- [x] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day05_Memory_Software__System_Vulnerabilities.tsv` (50 cards).
+- [x] Complete the self-check recall challenge at the bottom of this note.
 
 ---
 

@@ -40,11 +40,11 @@ Every single video below includes its **direct YouTube URL** (with playlist cont
 - [x] **#023** – [Impersonation - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=X3yoNAVuKwA&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=23) `[Day 04]`
 - [x] **#024** – [Watering Hole Attacks - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=z413PV6l_Ys&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=24) `[Day 04]`
 - [x] **#025** – [Other Social Engineering Attacks - CompTIA Security+ SY0-701 - 2.2](https://www.youtube.com/watch?v=akoDmeV3LQo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=25) `[Day 04]`
-- [ ] **#026** – [Memory Injections - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=kBcTczu8FsM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=26) `[Day 05]`
-- [ ] **#027** – [Buffer Overflows - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=0-qeeI5jTqU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=27) `[Day 05]`
-- [ ] **#028** – [Race Conditions - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=MKptc1lPSw8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=28) `[Day 05]`
-- [ ] **#029** – [Malicious Updates - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=KbtUrdBy9Yo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=29) `[Day 05]`
-- [ ] **#030** – [Operating System Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=narir8qpGq8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=30) `[Day 05]`
+- [x] **#026** – [Memory Injections - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=kBcTczu8FsM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=26) `[Day 05]`
+- [x] **#027** – [Buffer Overflows - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=0-qeeI5jTqU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=27) `[Day 05]`
+- [x] **#028** – [Race Conditions - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=MKptc1lPSw8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=28) `[Day 05]`
+- [x] **#029** – [Malicious Updates - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=KbtUrdBy9Yo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=29) `[Day 05]`
+- [x] **#030** – [Operating System Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=narir8qpGq8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=30) `[Day 05]`
 - [ ] **#031** – [SQL Injection - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=qFUOLkEk8AQ&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=31) `[Day 06]`
 - [ ] **#032** – [Cross-site Scripting - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=PKgw0CLZIhE&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=32) `[Day 06]`
 - [ ] **#033** – [Hardware Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=TaTaEvqjjDM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=33) `[Day 06]`

@@ -155,12 +155,21 @@ def get_20_day_mapping():
     plan["Day 06"] = {
         "title": "Web Application Attacks (OWASP Top 10)",
         "domain": "Domain 2: Threats, Vulnerabilities & Mitigations",
-        "objective": "2.3 Web Vulnerabilities & Exploits",
+        "objective": "2.3 Web, Platform & Zero-Day Vulnerabilities",
         "video_indices": [31, 32, 33, 34, 35, 36, 37, 38, 39],
         "vault_notes": [
-            "02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.3 - Vulnerability Types & Exposures.md"
+            "02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.3 - Vulnerability Types & Exposures.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 031 - SQL Injection - Syntax, Union-Blind SQLi & Parameterized Queries.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 032 - Cross-Site Scripting - Stored, Reflected, DOM XSS, CSRF & SSRF.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 033 - Hardware Vulnerabilities - Firmware, EOL-EOSL & Legacy Systems.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 034 - Virtualization Vulnerabilities - VM Escape, Resource Reuse & Hypervisors.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 035 - Cloud-Specific Vulnerabilities - Shared Responsibility, APIs & Misconfigured Storage.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 036 - Supply Chain Vulnerabilities - Service Providers, Hardware & Dependencies.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 037 - Misconfiguration Vulnerabilities - Default Creds, Open Permissions & Unsecured Services.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 038 - Mobile Device Vulnerabilities - Sideloading, Jailbreaking & Rooting.md",
+            "00 - 20-Day Study Plan/Day 06 - Deep Dives/Video 039 - Zero-Day Vulnerabilities - Discovery, Exploit Markets & Compensating Defenses.md"
         ],
-        "cards": [c for c in d2 if "WebAttacks" in c[2] and "Directory Traversal" not in c[0]]
+        "cards": [c for c in d2 if any(k in c[2] for k in ["WebAttacks", "PlatformVulns"])]
     }
     
     # Day 07: Malware Classifications & Core Network Ports (Part 1)
