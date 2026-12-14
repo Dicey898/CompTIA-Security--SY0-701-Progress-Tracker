@@ -8,12 +8,12 @@
 ## 🎯 Day 06 Goals & Overview
 Welcome to Day 06—completing **Objective 2.3 (Vulnerability Types & Exposures)**! Today covers every remaining vulnerability class across the modern enterprise stack: **Web Application Attacks** (SQLi, Stored/Reflected/DOM XSS, CSRF, SSRF, Directory Traversal, XXE), **Hardware & Firmware** (UEFI rootkits, EOL/EOSL, Spectre/Rowhammer), **Virtualization** (VM Escape, Resource Reuse, VM Sprawl), **Cloud** (Shared Responsibility, public buckets, CSPM/CASB, IMDSv2), **Supply Chain** (SCA, Dependency Confusion, Hardware Interdiction), **Misconfigurations**, **Mobile Devices** (Side Loading, Jailbreaking, Rooting, MDM), and **Zero-Day Vulnerability Disclosure & Defenses**.
 
-- [ ] Watch today's assigned Professor Messer YouTube modules (Videos #031 through #039).
-- [ ] Review each video's dedicated deep-dive study note in `Day 06 - Deep Dives/`.
-- [ ] Read and annotate the core Domain 2 vault note:
+- [x] Watch today's assigned Professor Messer YouTube modules (Videos #031 through #039).
+- [x] Review each video's dedicated deep-dive study note in `Day 06 - Deep Dives/`.
+- [x] Read and annotate the core Domain 2 vault note:
   - [[02 - Domain 2 - Threats Vulnerabilities and Mitigations/2.3 - Vulnerability Types & Exposures|2.3 Vulnerability Types & Exposures]]
-- [ ] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day06_Web_Application_Attacks_OWASP_Top_10.tsv` (61 cards).
-- [ ] Complete the self-check recall challenge at the bottom of this note.
+- [x] Import and drill today's expanded Anki flashcard deck: `Anki Decks/Daily Decks/Day06_Web_Application_Attacks_OWASP_Top_10.tsv` (61 cards).
+- [x] Complete the self-check recall challenge at the bottom of this note.
 
 ---
 

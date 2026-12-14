@@ -45,15 +45,15 @@ Every single video below includes its **direct YouTube URL** (with playlist cont
 - [x] **#028** – [Race Conditions - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=MKptc1lPSw8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=28) `[Day 05]`
 - [x] **#029** – [Malicious Updates - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=KbtUrdBy9Yo&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=29) `[Day 05]`
 - [x] **#030** – [Operating System Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=narir8qpGq8&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=30) `[Day 05]`
-- [ ] **#031** – [SQL Injection - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=qFUOLkEk8AQ&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=31) `[Day 06]`
-- [ ] **#032** – [Cross-site Scripting - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=PKgw0CLZIhE&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=32) `[Day 06]`
-- [ ] **#033** – [Hardware Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=TaTaEvqjjDM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=33) `[Day 06]`
-- [ ] **#034** – [Virtualization Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=t2JrPrzRDLA&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=34) `[Day 06]`
-- [ ] **#035** – [Cloud-specific Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=V2DCYO-sWRQ&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=35) `[Day 06]`
-- [ ] **#036** – [Supply Chain Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=WqvCJLpwExY&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=36) `[Day 06]`
-- [ ] **#037** – [Misconfiguration Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=NBKzlUqzVmE&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=37) `[Day 06]`
-- [ ] **#038** – [Mobile Device Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=DRfAwwdzYpU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=38) `[Day 06]`
-- [ ] **#039** – [Zero-day Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=FDFxGLnZtoY&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=39) `[Day 06]`
+- [x] **#031** – [SQL Injection - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=qFUOLkEk8AQ&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=31) `[Day 06]`
+- [x] **#032** – [Cross-site Scripting - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=PKgw0CLZIhE&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=32) `[Day 06]`
+- [x] **#033** – [Hardware Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=TaTaEvqjjDM&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=33) `[Day 06]`
+- [x] **#034** – [Virtualization Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=t2JrPrzRDLA&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=34) `[Day 06]`
+- [x] **#035** – [Cloud-specific Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=V2DCYO-sWRQ&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=35) `[Day 06]`
+- [x] **#036** – [Supply Chain Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=WqvCJLpwExY&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=36) `[Day 06]`
+- [x] **#037** – [Misconfiguration Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=NBKzlUqzVmE&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=37) `[Day 06]`
+- [x] **#038** – [Mobile Device Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=DRfAwwdzYpU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=38) `[Day 06]`
+- [x] **#039** – [Zero-day Vulnerabilities - CompTIA Security+ SY0-701 - 2.3](https://www.youtube.com/watch?v=FDFxGLnZtoY&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=39) `[Day 06]`
 - [ ] **#040** – [An Overview of Malware - CompTIA Security+ SY0-701 - 2.4](https://www.youtube.com/watch?v=-eZs8wjjGGE&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=40) `[Day 07]`
 - [ ] **#041** – [Viruses and Worms - CompTIA Security+ SY0-701 - 2.4](https://www.youtube.com/watch?v=Su8ANmAoerU&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=41) `[Day 07]`
 - [ ] **#042** – [Spyware and Bloatware - CompTIA Security+ SY0-701 - 2.4](https://www.youtube.com/watch?v=-VmI3xFJw78&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv&index=42) `[Day 07]`
